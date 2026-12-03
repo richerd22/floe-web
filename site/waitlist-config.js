@@ -1,1 +1,4 @@
-export const buttondownUsername = "floe";
+export const waitlist = {
+  endpoint: "",
+  email: "",
+};

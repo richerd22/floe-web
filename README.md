@@ -18,7 +18,12 @@ node --test
 
 ## Waitlist
 
-Set the public Buttondown newsletter username in [`site/waitlist-config.js`](site/waitlist-config.js) (default: `floe`). The form [posts directly to Buttondown](https://docs.buttondown.com/building-your-subscriber-base#embedding-an-html-form), which handles errors and sends the confirmation email. No API key or Buttondown DNS records are needed for the form. Set the username to an empty string to hide the form.
+Edit [`site/waitlist-config.js`](site/waitlist-config.js):
+
+- **`endpoint`**: A public HTTPS form endpoint, such as a Formspree form URL. It must allow requests from `https://floe.cold.fyi` (and your local origin if testing against it), accept a URL-encoded `POST` with an `email` field, and return a 2xx only when the signup is accepted.
+- **`email`**: A public, monitored email address that can receive waitlist requests. With no endpoint, the signup opens a draft in the visitor’s email app; it does not register them until they send the email and you add them. If both are set, the address also appears as a fallback after a submission error.
+
+Set at least one option before launch. Without either option the site shows that signups are unavailable and does not collect emails. Everything under `site/` is public; never put a secret or private API token in this configuration.
 
 ## Publish on GitHub Pages
 

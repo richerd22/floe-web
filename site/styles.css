@@ -246,8 +246,10 @@ dt { display: flex; gap: .65rem; align-items: baseline; font-weight: 700; }
 .form-row input:focus-visible, .signup .button:focus-visible { outline-color: var(--ice); }
 .signup .button { background: var(--ice); color: #132d27; }
 .signup .button:hover { background: #dbffe9; }
+.signup .button:disabled { cursor: wait; opacity: .7; }
 .form-note { font-size: .875rem; }
-#waitlist-note { margin-top: .65rem; }
+.form-note:not(:empty) + .form-note:not(:empty), form:not([hidden]) ~ .form-note:not(:empty),
+#email-fallback:not([hidden]) ~ .form-note:not(:empty) { margin-top: .65rem; }
 
 footer {
   display: flex;
