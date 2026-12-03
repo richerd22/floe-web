@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Floe converts images, PDFs, audio, and video right on your Mac. Join the waitlist for launch updates.">
+  <title>Floe — File conversion for macOS</title>
+  <link rel="icon" href="./floe.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./waitlist.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="page frame" id="top">
+    <a class="brand" href="#top"><img src="./floe.svg" width="32" height="32" alt="">Floe</a>
+    <nav aria-label="Main">
+      <a class="nav-method" href="#how">How it works</a>
+      <a class="nav-cta" href="#waitlist">Join the waitlist <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero page frame" aria-labelledby="intro">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="signal"></span> A local-first Mac utility</p>
+        <h1 id="intro">File conversion<br>in <em>one drop.</em></h1>
+        <p class="lede">Floe converts images, PDFs, audio, and video right on your Mac. Drag a file, hold Shift, and drop it on the format you want.</p>
+        <a class="button" href="#waitlist">Join the waitlist <span aria-hidden="true">↗</span></a>
+        <p class="spec">Apple silicon <span aria-hidden="true">/</span> macOS 14 or later</p>
+      </div>
+      <figure class="plate">
+        <div class="plate-top"><span>FLOE / FIELD GUIDE</span><span>FIG. 01</span></div>
+        <img src="./wheel.svg" width="600" height="450" alt="Illustration of an image dragged onto the JPEG option in Floe’s conversion wheel.">
+        <figcaption><span><span class="dot"></span> THE CONVERSION WHEEL</span><span>DRAG + SHIFT</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="band" id="how" aria-labelledby="method">
+      <div class="page frame">
+        <header class="section-head">
+          <p class="eyebrow">01 / The gesture</p>
+          <h2 id="method">From file to format.</h2>
+        </header>
+        <ol class="steps" role="list">
+          <li><span aria-hidden="true">01</span><h3>Drag a file</h3><p>Start dragging one or more files from Finder.</p></li>
+          <li><span aria-hidden="true">02</span><h3>Hold Shift</h3><p>The conversion wheel opens beside your cursor.</p></li>
+          <li><span aria-hidden="true">03</span><h3>Drop to convert</h3><p>Drop on a format. Floe normally saves the result next to the original without replacing it.</p></li>
+        </ol>
+        <p class="method-note">Prefer a picker? Choose <strong>Convert File…</strong> from the Floe menu bar icon.</p>
+      </div>
+    </section>
+
+    <section class="formats page frame" id="formats" aria-labelledby="files">
+      <header class="section-head">
+        <p class="eyebrow">02 / Supported files</p>
+        <h2 id="files">Four kinds of files.<br>One tool.</h2>
+        <p class="lede">Floe uses the codecs built into macOS. No uploads, accounts, or extra engines.</p>
+      </header>
+      <dl class="format-list">
+        <div><dt><span aria-hidden="true">01</span> Images</dt><dd>PNG, JPEG, HEIC, TIFF, and PDF. Resize images to fit, or combine them into one PDF.</dd></div>
+        <div><dt><span aria-hidden="true">02</span> PDF</dt><dd>Export pages as PNGs or compress images in a PDF for screen viewing.</dd></div>
+        <div><dt><span aria-hidden="true">03</span> Audio</dt><dd>Convert to AAC in M4A, WAV, or AIFF.</dd></div>
+        <div><dt><span aria-hidden="true">04</span> Video</dt><dd>Convert to MP4 or MOV, make a smaller MP4 or a short GIF, or extract audio to M4A.</dd></div>
+      </dl>
+    </section>
+
+    <section class="waitlist page frame" id="waitlist" aria-labelledby="signup">
+      <div class="waitlist-panel">
+        <div>
+          <p class="eyebrow">03 / Launch updates</p>
+          <h2 id="signup">Join the waitlist.</h2>
+          <p>Leave your email to hear when Floe is ready.</p>
+        </div>
+        <div class="signup">
+          <form id="waitlist-form" method="post" hidden>
+            <label for="email">Email address</label>
+            <div class="form-row">
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+              <button class="button" type="submit">Join waitlist <span aria-hidden="true">↗</span></button>
+            </div>
+          </form>
+          <a class="button" id="email-fallback" hidden>Join by email <span aria-hidden="true">↗</span></a>
+          <p id="waitlist-note" class="form-note">Online signups aren’t available right now.</p>
+          <p id="waitlist-status" class="form-note" role="status"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page frame">
+    <p><a class="brand" href="#top"><img src="./floe.svg" width="28" height="28" alt="">Floe</a> <span>by Third Polar Arch</span></p>
+    <p>Made for Apple silicon · macOS 14+</p>
+  </footer>
+</body>
+</html>
