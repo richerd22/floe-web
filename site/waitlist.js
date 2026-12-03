@@ -8,6 +8,8 @@ export function setupWaitlist(root, config, send = fetch) {
   const note = root.querySelector("#waitlist-note");
   const status = root.querySelector("#waitlist-status");
 
+  if (config.enabled === false) return;
+
   if (config.email) {
     fallback.href = `mailto:${config.email}?subject=Floe%20waitlist&body=Please%20add%20me%20to%20the%20Floe%20waitlist.`;
   }
@@ -33,7 +35,11 @@ export function setupWaitlist(root, config, send = fetch) {
       const response = await send(config.endpoint, {
         method: "POST",
         headers: { Accept: "application/json" },
-        body: new URLSearchParams({ email: email.value.trim() }),
+        body: new URLSearchParams({
+          project: config.project,
+          email: email.value.trim(),
+          website: form.elements.namedItem("website").value,
+        }),
         signal: AbortSignal.timeout(15000),
       });
       if (!response.ok) throw new Error("Waitlist signup failed");

@@ -20,10 +20,11 @@ node --test
 
 Edit [`site/waitlist-config.js`](site/waitlist-config.js):
 
-- **`endpoint`**: A public HTTPS form endpoint, such as a Formspree form URL. It must allow requests from `https://floe.cold.fyi` (and your local origin if testing against it), accept a URL-encoded `POST` with an `email` field, and return a 2xx only when the signup is accepted.
+- **`enabled`**: Set to `false` to pause the waitlist without removing its service configuration.
+- **`endpoint`** and **`project`**: Floe uses `https://signups.thirdpolararch.workers.dev/v1/signup` with project `floe`. The site sends a URL-encoded `POST` with `project`, `email`, and the `website` honeypot and requests a JSON response. For local testing, set the endpoint to your local Worker and allow `http://localhost:8000` in its Floe project config.
 - **`email`**: A public, monitored email address that can receive waitlist requests. With no endpoint, the signup opens a draft in the visitor’s email app; it does not register them until they send the email and you add them. If both are set, the address also appears as a fallback after a submission error.
 
-Set at least one option before launch. Without either option the site shows that signups are unavailable and does not collect emails. Everything under `site/` is public; never put a secret or private API token in this configuration.
+With signups disabled, the site shows that they are unavailable and does not collect emails. Everything under `site/` is public; never put a secret or private API token in this configuration.
 
 ## Publish on GitHub Pages
 

@@ -1,4 +1,6 @@
 export const waitlist = {
-  endpoint: "",
+  enabled: true,
+  endpoint: "https://signups.thirdpolararch.workers.dev/v1/signup",
+  project: "floe",
   email: "",
 };
