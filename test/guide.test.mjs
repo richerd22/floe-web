@@ -47,3 +47,10 @@ test("guide pages use the same footer as the landing page", () => {
     assert.equal(footer(file)?.replace('src="../floe.svg"', 'src="./floe.svg"'), landing, file);
   }
 });
+
+test("public copy describes the Drift Bar, not the retired wheel", () => {
+  for (const file of docs) {
+    assert.doesNotMatch(read(file), /\bwheel\b|Convert File…/i, file);
+  }
+  assert.match(read("guide/start.html"), /Drag <strong>Floe<\/strong> onto <strong>Applications<\/strong>/);
+});

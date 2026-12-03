@@ -31,31 +31,43 @@
   <main class="page frame guide" id="main">
     <p class="eyebrow"><span class="signal"></span> Field guide</p>
     <h1>Get started</h1>
-    <p class="lede">Install and make your first conversion.</p>
+    <p class="lede">Install Floe and run your first action.</p>
     <section>
       <h2>Install Floe</h2>
-      <p>You need an Apple silicon Mac (M1 or later) with macOS 14 or later. If you already have a trusted Floe ZIP, unzip it, move <strong>Floe.app</strong> to Applications, and open it. If you’re waiting for Floe, <a href="../#waitlist">join the waitlist for launch updates</a>. The waitlist is not an app download.</p>
-      <h3>If macOS blocks an unnotarized build</h3>
-      <p>Only proceed if you trust where the build came from. On macOS 15 and later, attempt to open Floe once and dismiss the warning. Then open <strong>System Settings → Privacy &amp; Security</strong>, scroll to the security section, choose <strong>Open Anyway</strong>, and confirm. This approves that app; it does not turn off Gatekeeper. If the button is missing, try opening Floe again. If your Mac is managed, ask your administrator rather than bypassing its policy.</p>
+      <p>You need an Apple silicon Mac (M1 or later) with macOS 14 or later. If you’re waiting for Floe, <a href="../#waitlist">join the waitlist for launch updates</a>. The waitlist is not an app download.</p>
+      <ol>
+        <li>Open the Floe disk image (<strong>.dmg</strong>) you were sent. A window shows Floe next to your Applications folder.</li>
+        <li>Drag <strong>Floe</strong> onto <strong>Applications</strong>, then eject the disk image.</li>
+        <li>Open Floe from Applications or Spotlight. Don’t run it from Downloads or from the disk image; updates need it in Applications.</li>
+      </ol>
+      <p>Older test builds came as a ZIP. Unzip it, drag <strong>Floe.app</strong> into Applications, and open it from there.</p>
+      <h3>If your browser or macOS warns you</h3>
+      <p>Floe release builds are signed with a Developer ID and notarized by Apple, so the first launch should only ask you to confirm that you want to open an app downloaded from the internet. Some browsers warn about any new app download. If a warning names malware or says the app is damaged, don’t open it: delete the download and get a fresh link from Third Polar Arch.</p>
+      <p>Only for a test build you know is unnotarized and trust: on macOS 15 and later, attempt to open Floe once and dismiss the warning, then choose <strong>System Settings → Privacy &amp; Security → Open Anyway</strong> and confirm. This approves that app only. If your Mac is managed, ask your administrator rather than bypassing its policy.</p>
     </section>
     <section>
       <h2>Find Floe</h2>
-      <p>Floe opens Settings when it launches and when you reopen the app. It lives in the menu bar rather than the Dock: look for a snowflake when idle or an hourglass while a conversion is running. The <strong>Show the drag wheel</strong> setting is remembered and does not affect the file picker. Choose <strong>Quit Floe</strong> from the menu to stop it.</p>
+      <p>Floe opens Settings the first time it launches and whenever you open the app again. It lives in the menu bar: look for a snowflake when idle or an hourglass while an action runs. In Floe 0.2.0, the first open can show nothing; open Floe a second time to bring up Settings.</p>
+      <p>Floe has no Dock icon unless you turn on <strong>Show Floe in the Dock</strong> in <strong>Settings → General</strong>. The same page has <strong>Launch at login</strong> and backups of your settings. Choose <strong>Quit Floe</strong> from the menu to stop it.</p>
     </section>
     <section>
-      <h2>Try the wheel</h2>
+      <h2>Try the Drift Bar</h2>
       <ol>
-        <li>In Finder, start dragging a PNG. You can also drag from another app if it supplies actual local file URLs.</li>
-        <li>After the drag starts, hold <kbd>Shift</kbd> until the wheel appears near the pointer. You can let go of Shift once it opens.</li>
-        <li>Move onto <strong>JPEG</strong> and drop. The center of the wheel is not a target, and dropping without moving after the wheel opens does not start a conversion. Press <kbd>Esc</kbd> to dismiss the wheel, or drop outside it to leave the drop to the app underneath.</li>
-        <li>Wait for the conversion panel to finish, then choose <strong>Reveal in Finder</strong> to find the new JPEG.</li>
+        <li>In Finder, start dragging a PNG. Other apps work too if they supply local files.</li>
+        <li>After the drag starts, press <kbd>Shift</kbd>. The Floating Drift Bar appears near the pointer; you can let go of Shift once it opens.</li>
+        <li>Drop on the <strong>JPEG</strong> chip, or pick it with the arrow keys and drop on the bar. Press <kbd>Esc</kbd> to dismiss the bar, or drop outside it to leave the drop to the app underneath.</li>
+        <li>The result appears in the Live Handoff Strip. Drag it into another app, or choose <strong>Keep…</strong> to save a permanent copy.</li>
       </ol>
-      <p>You can select and drag several files to apply an action to the batch. For image-to-PDF, the drop order becomes the page order. See <a href="./formats.html#batches">batches and output</a> for what is kept when you cancel.</p>
-      <p>Use Shift for conversions. You may see empty Tools or Actions wheels if you hold Command or Control after dragging; those categories have no actions in this version.</p>
+      <p>The bar groups actions into <strong>Transform</strong> (conversions and crops), <strong>Prepare</strong>, and <strong>Send</strong>. Prepare and Send work on mixed selections. See <a href="./formats.html#batches">batches and handoff</a> for what happens with many files.</p>
+      <p>Start moving the file before you press Shift. Pressing a modifier first, such as Control-click, opens a Finder menu instead.</p>
     </section>
     <section>
       <h2>Use the picker instead</h2>
-      <p>Choose <strong>Convert File…</strong> from the menu bar or press <kbd>⌥⌘O</kbd>. Choose one file, select a format with the arrow keys or pointer, and confirm with Return or <strong>Convert</strong>. To reopen Settings, use the menu or <kbd>⌥⌘,</kbd>. Close Settings with <kbd>Esc</kbd> or <kbd>⌘W</kbd> without quitting Floe. If another app has taken a shortcut, use the menu instead.</p>
+      <p>Choose <strong>Open Files…</strong> from the menu bar or press <kbd>⌥⌘O</kbd>. Pick files or folders, choose an action with the arrow keys or pointer, and press Return. Reopen Settings from the menu or with <kbd>⌥⌘,</kbd>. Close Settings with <kbd>Esc</kbd> or <kbd>⌘W</kbd> without quitting Floe.</p>
+    </section>
+    <section>
+      <h2>Make it yours</h2>
+      <p><strong>Settings → Modules</strong> lists everything Floe can do. File Actions and the Drift Bar are always available; turn off <strong>Show the Floating Drift Bar</strong> if you only want the picker. Optional modules start off and only ask for a macOS permission when you use a feature that needs it. <strong>Pause all modules</strong> in the menu stops optional modules without forgetting your choices.</p>
     </section>
   </main>
 

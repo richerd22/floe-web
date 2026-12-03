@@ -34,25 +34,29 @@
     <p class="lede">Know what Floe accesses and what to check if something fails.</p>
     <section>
       <h2>Privacy and permissions</h2>
-      <p>Floe runs conversions on your Mac using macOS image, PDF, audio, and video frameworks. No conversion account, external conversion service, or additional codec engine is needed. The app reads selected or dragged files and writes copies and temporary working files. Files stored in a synced folder may still sync through the service that manages that folder.</p>
+      <p>Floe runs on your Mac using macOS image, PDF, audio, and video frameworks. It needs no account, external conversion service, or extra codec engine. It reads files you select or drag and writes new copies and temporary working files. Files in a synced folder may still sync through the service that manages that folder.</p>
       <dl class="format-list guide-actions">
-        <div><dt>Files and Folders</dt><dd>macOS can prompt when Floe reads or saves in a protected location, such as Desktop, Documents, or Downloads. Allow access only for a location you want Floe to use, or move the file to an accessible folder. Review access in <strong>System Settings → Privacy &amp; Security → Files and Folders</strong>.</dd></div>
-        <div><dt>Other permissions</dt><dd>Floe does not require Accessibility, Input Monitoring, Screen Recording, Automation, camera, microphone, or Full Disk Access for the documented features. The wheel uses mouse and modifier state during Finder-style drags; the two shortcuts are registered with macOS. An approval in Privacy &amp; Security for a trusted unnotarized build is a separate launch decision, not a file permission.</dd></div>
-        <div><dt>Website waitlist</dt><dd>The <a href="../#waitlist">waitlist is open</a>. If you sign up, this site sends your email address to Third Polar Arch’s shared signup service for Floe launch updates. The waitlist is separate from the app and does not receive conversion files.</dd></div>
+        <div><dt>Files and Folders</dt><dd>macOS can prompt when Floe reads or saves in a protected location, such as Desktop, Documents, or Downloads. Allow access only for a location you want Floe to use. Review access in <strong>System Settings → Privacy &amp; Security → Files and Folders</strong>.</dd></div>
+        <div><dt>Other permissions</dt><dd>File Actions and the Drift Bar need no Accessibility, Input Monitoring, Screen Recording, camera, microphone, or Full Disk Access. Optional modules that need one ask only when you use that feature. If you decline, that feature shows how to allow it later and the rest of Floe keeps working.</dd></div>
+        <div><dt>Website waitlist</dt><dd>The <a href="../#waitlist">waitlist is open</a>. If you sign up, this site sends your email address to Third Polar Arch’s shared signup service for Floe launch updates. The waitlist is separate from the app and never receives your files.</dd></div>
       </dl>
     </section>
     <section>
       <h2>Troubleshooting and FAQ</h2>
-      <h3>Why doesn’t the wheel appear?</h3>
-      <p>Check that Floe is running and the wheel is enabled in Settings. Start the drag before pressing Shift and give Floe time to inspect the file. If dragging from the Downloads stack in the Dock, open Downloads in Finder and start there. Try <strong>Convert File…</strong> to see whether the file is readable or has any eligible actions.</p>
-      <h3>Why is a format missing, or why did export fail?</h3>
-      <p>Action eligibility depends on the file’s content and enabled tracks. Download cloud placeholders fully and try opening the file in Preview or QuickTime Player. If a PDF is locked, unlock it in Preview and save an unlocked copy you are allowed to use. A file that opens in another app can still use a codec macOS cannot export. Try a fresh copy or a different format.</p>
+      <h3>My browser flagged the download</h3>
+      <p>Don’t open a download that a warning calls malware or damaged. Delete it, get a fresh link from Third Polar Arch, and tell us which browser warned you. Current releases are disk images signed with a Developer ID and notarized by Apple.</p>
+      <h3>I opened Floe and nothing happened</h3>
+      <p>Look for the snowflake in the menu bar; Floe has no window until you open Settings. Open Floe again from Applications to bring up Settings. If you launched it from Downloads or the disk image, quit it, move it to Applications, and open it from there.</p>
+      <h3>Why doesn’t the Drift Bar appear?</h3>
+      <p>Check that Floe is running and <strong>Show the Floating Drift Bar</strong> is on in <strong>Settings → Modules</strong>. Start the drag before pressing Shift. If dragging from the Downloads stack in the Dock, open Downloads in Finder and start there. Try <strong>Open Files…</strong> to see whether the file is readable and has actions.</p>
+      <h3>Why is an action missing, or why did it fail?</h3>
+      <p>Actions depend on the file’s content and tracks. Download cloud placeholders fully and check the file opens in Preview or QuickTime Player. Unlock a locked PDF in Preview and save an unlocked copy you are allowed to use. A file that opens elsewhere can still use a codec macOS cannot export; try another format.</p>
       <h3>Where is my output?</h3>
-      <p>Choose <strong>Reveal in Finder</strong> in the conversion panel to locate saved files. The panel can also report a Downloads fallback or an error. If nothing saved, check available disk space and file access. Compression may leave no output because the original was already compact.</p>
+      <p>Results wait in the Live Handoff Strip as temporary files. Drag them where you need them or choose <strong>Keep…</strong> to save a copy; Floe never overwrites a file and adds a number when a name is taken. <strong>Activity</strong> in the menu lists recent actions and can undo them. Compression can finish with no output when the original is already small enough.</p>
       <h3>Does Floe remove private metadata?</h3>
-      <p>No. Supported image exports can preserve information such as EXIF and GPS. Check a copy’s metadata with a dedicated tool before sharing it if that information is sensitive.</p>
-      <h3>Can another app trigger a conversion automatically?</h3>
-      <p>Currently integration means dragging local files from Finder or another app that supplies file URLs, or choosing a file from the picker. There is no Floe Shortcuts action, plug-in system, or automation API in this version.</p>
+      <p>Not by default. Image exports can keep EXIF and GPS data. Check a copy with a dedicated tool before sharing it if that matters.</p>
+      <h3>Can another app trigger Floe automatically?</h3>
+      <p>Not yet. Today you drag local files from Finder or another app, or choose them in the picker. There is no Shortcuts action, plug-in system, or automation API in this version.</p>
     </section>
   </main>
 
