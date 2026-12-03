@@ -40,11 +40,14 @@
         <div><dt>PDFs</dt><dd><strong>Pages to PNG:</strong> render visible annotations and the page crop area up to 2×, capped at 4096 pixels on the long edge. Floe writes numbered PNGs to a new pages folder. <strong>Compress PDF:</strong> optimize embedded images for screens; quality can drop, and Floe saves a copy only if it is smaller. Locked PDFs need an unlocked copy first.</dd></div>
         <div><dt>Audio</dt><dd><strong>M4A:</strong> encode compatible audio as AAC; this is not a lossless ALAC conversion. <strong>WAV / AIFF:</strong> write PCM when the input supports it; existing integer PCM bit depth is retained, while floating-point input to AIFF is written as 24-bit integer PCM.</dd></div>
         <div><dt>Video</dt><dd><strong>MP4 / MOV:</strong> export with the macOS high-quality preset. <strong>Smaller MP4:</strong> use a lighter preset; publish only if the result is smaller, has a lower video data rate, and is no larger in frame dimensions. <strong>Extract M4A:</strong> save AAC from a video with an enabled audio track. <strong>GIF (6 s max):</strong> a silent loop from the start of the enabled video track at 10 fps, capped at 480 pixels on the long edge.</dd></div>
+        <div><dt>Crops</dt><dd><strong>Crop 1:1, 4:5 Post, 9:16 Story, 16:9, 3:2, 2:3:</strong> under Transform, crop an image to that shape while trying to keep the subject in frame. Floe never enlarges the image.</dd></div>
+        <div><dt>Send size targets</dt><dd><strong>Discord 10 MB, Email 18 MB, Web 2 MB, Custom:</strong> compress an image, video, or PDF to fit a size limit. Set Custom in <strong>Settings → General</strong> (50 MB by default). Floe saves a copy only if the original is over the limit and the result fits. Compressed PDFs keep selectable text.</dd></div>
+        <div><dt>Prepare</dt><dd>Actions that work on any selection, even mixed formats, such as making an archive of the files you dropped.</dd></div>
       </dl>
     </section>
     <section>
       <h2>Presets and repeatable recipes</h2>
-      <p>The fit sizes, compression, and GIF settings are built-in presets. There are no editable presets, saved templates, custom encoder settings, or multi-step workflows in this version. These are examples you can repeat by hand:</p>
+      <p>The fit sizes, crops, size targets, and GIF settings are built-in presets; only the Custom size limit is editable. There are no saved templates, custom encoder settings, or saved multi-step workflows in this version, but you can run another action on a result from the Live Handoff Strip. These are examples you can repeat by hand:</p>
       <ul>
         <li><strong>Send a screenshot:</strong> use Fit 800 px to keep its writable source format and cap its dimensions. Fit re-encodes even an image below the cap and does not guarantee fewer bytes. JPEG is another option when transparency is not needed; it replaces transparency with white.</li>
         <li><strong>Assemble scanned pages:</strong> drag the scans together and use Image to PDF. Check the result’s page order before sharing.</li>
@@ -52,9 +55,9 @@
       </ul>
     </section>
     <section id="batches">
-      <h2>Batches and output</h2>
-      <p>The wheel offers an action if at least one file in the drop qualifies. Floe processes supported files in drop order, skips incompatible files, and reports failures. Image to PDF makes a single PDF named after the first accepted image; if an eligible image fails in the combined conversion, Floe does not save a partial PDF.</p>
-      <p>Results normally go beside the input. If Floe cannot create its working folder there because of access restrictions, it tries Downloads. Existing filenames are left alone; Floe adds a number when needed. The progress panel offers <strong>Cancel</strong>, which stops unfinished work when the current operation can stop. If you quit with active conversions, Floe asks whether to keep converting or cancel and quit. Outputs already saved are kept either way.</p>
+      <h2>Batches and handoff</h2>
+      <p>The Drift Bar offers a conversion if at least one file in the drop qualifies, and Prepare and Send actions work on the whole selection. Floe processes supported files in drop order, skips incompatible files, and reports failures. Image to PDF makes a single PDF named after the first accepted image; if an eligible image fails in the combined conversion, Floe does not save a partial PDF.</p>
+      <p>Results are temporary until you keep them. They appear in the Live Handoff Strip, where you can drag them into another app, copy them, run another action on them, or choose <strong>Keep…</strong> to save permanent copies in a folder you pick. Existing filenames are left alone; Floe adds <code>-2</code>, <code>-3</code>, and so on when needed. <strong>Cancel</strong> stops unfinished work, and if you quit during an action, Floe asks whether to keep going or cancel. <strong>Activity</strong> in the menu lists recent actions and can undo them.</p>
     </section>
   </main>
 
