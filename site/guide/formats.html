@@ -14,7 +14,7 @@
   <header class="page frame" id="top">
     <a class="brand" href="../"><img src="../floe.svg" width="32" height="32" alt="">Floe</a>
     <nav aria-label="Main">
-      <a class="nav-cta" href="../#waitlist">Join the waitlist <span aria-hidden="true">↗</span></a>
+      <a class="nav-cta" href="../#waitlist">Launch updates <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
@@ -46,15 +46,15 @@
       <h2>Presets and repeatable recipes</h2>
       <p>The fit sizes, compression, and GIF settings are built-in presets. There are no editable presets, saved templates, custom encoder settings, or multi-step workflows in this version. These are examples you can repeat by hand:</p>
       <ul>
-        <li><strong>Send a screenshot:</strong> use Fit 800 px to keep its writable source format and reduce its dimensions, or choose JPEG if file size matters more than transparency. JPEG replaces transparency with white.</li>
+        <li><strong>Send a screenshot:</strong> use Fit 800 px to keep its writable source format and cap its dimensions. Fit re-encodes even an image below the cap and does not guarantee fewer bytes. JPEG is another option when transparency is not needed; it replaces transparency with white.</li>
         <li><strong>Assemble scanned pages:</strong> drag the scans together and use Image to PDF. Check the result’s page order before sharing.</li>
         <li><strong>Share a short clip:</strong> choose GIF for a silent loop or Smaller MP4 for a smaller video. The latter can decline to save if it cannot improve on the original.</li>
       </ul>
     </section>
     <section id="batches">
       <h2>Batches and output</h2>
-      <p>The wheel offers an action if at least one file in the drop qualifies. Floe processes supported files in drop order, skips incompatible files, and reports failures. Image to PDF makes a single PDF named after the first accepted image.</p>
-      <p>Results normally go beside the input. If Floe cannot create its working folder there because of access restrictions, it tries Downloads. Existing filenames are left alone; Floe adds a number when needed. The progress panel offers Cancel, which stops unfinished work when the current operation can stop. Outputs already saved are kept, including when you cancel and quit.</p>
+      <p>The wheel offers an action if at least one file in the drop qualifies. Floe processes supported files in drop order, skips incompatible files, and reports failures. Image to PDF makes a single PDF named after the first accepted image; if an eligible image fails in the combined conversion, Floe does not save a partial PDF.</p>
+      <p>Results normally go beside the input. If Floe cannot create its working folder there because of access restrictions, it tries Downloads. Existing filenames are left alone; Floe adds a number when needed. The progress panel offers <strong>Cancel</strong>, which stops unfinished work when the current operation can stop. If you quit with active conversions, Floe asks whether to keep converting or cancel and quit. Outputs already saved are kept either way.</p>
     </section>
   </main>
 
