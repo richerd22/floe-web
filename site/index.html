@@ -73,24 +73,27 @@
           <p>Leave your email to hear when Floe is ready.</p>
         </div>
         <div class="signup">
-          <form id="waitlist-form" method="post" hidden>
+          <form id="waitlist-form" method="post" target="_blank" rel="noopener" hidden>
             <label for="email">Email address</label>
             <div class="form-row">
               <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
-              <button class="button" type="submit">Join waitlist <span aria-hidden="true">↗</span></button>
+              <button class="button" type="submit" aria-describedby="waitlist-note">Join waitlist <span aria-hidden="true">↗</span></button>
             </div>
+            <input type="hidden" name="embed" value="1">
+            <p id="waitlist-note" class="form-note">Buttondown opens in a new tab. Follow its instructions to confirm your signup. <a href="https://thirdpolararch.com/privacy">Privacy policy</a></p>
           </form>
-          <a class="button" id="email-fallback" hidden>Join by email <span aria-hidden="true">↗</span></a>
-          <p id="waitlist-note" class="form-note">Online signups aren’t available right now.</p>
-          <p id="waitlist-status" class="form-note" role="status"></p>
+          <p id="waitlist-unavailable" class="form-note">Online signups aren’t available right now.</p>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="page frame">
-    <p><a class="brand" href="#top"><img src="./floe.svg" width="28" height="28" alt="">Floe</a> <span>by Third Polar Arch</span></p>
-    <p>Made for Apple silicon · macOS 14+</p>
+    <p class="footer-credit"><a class="brand" href="#top"><img src="./floe.svg" width="28" height="28" alt="">Floe</a> <span>made with &lt;3 in boston, ma by <a href="https://thirdpolararch.com">third polar arch</a></span></p>
+    <nav class="footer-legal" aria-label="Legal">
+      <a href="https://thirdpolararch.com/terms">Terms</a>
+      <a href="https://thirdpolararch.com/privacy">Privacy</a>
+    </nav>
   </footer>
 </body>
 </html>

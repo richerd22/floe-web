@@ -246,10 +246,8 @@ dt { display: flex; gap: .65rem; align-items: baseline; font-weight: 700; }
 .form-row input:focus-visible, .signup .button:focus-visible { outline-color: var(--ice); }
 .signup .button { background: var(--ice); color: #132d27; }
 .signup .button:hover { background: #dbffe9; }
-.signup .button:disabled { cursor: wait; opacity: .7; }
 .form-note { font-size: .875rem; }
-.form-note:not(:empty) + .form-note:not(:empty), form:not([hidden]) ~ .form-note:not(:empty),
-#email-fallback:not([hidden]) ~ .form-note:not(:empty) { margin-top: .65rem; }
+#waitlist-note { margin-top: .65rem; }
 
 footer {
   display: flex;
@@ -260,7 +258,9 @@ footer {
   color: var(--muted);
   font-size: .85rem;
 }
-footer p:first-child { display: flex; align-items: center; flex-wrap: wrap; gap: .3rem .75rem; }
+.footer-credit { display: flex; align-items: center; flex-wrap: wrap; gap: .3rem .75rem; }
+.footer-legal { gap: 1rem; }
+.footer-legal a { font-size: inherit; text-decoration: underline; text-underline-offset: .2em; }
 footer .brand { color: var(--ink); font-size: 1.15rem; }
 
 @media (max-width: 56rem) {
