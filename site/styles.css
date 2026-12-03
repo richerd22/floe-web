@@ -265,6 +265,33 @@ footer {
 .footer-legal a { font-size: inherit; text-decoration: underline; text-underline-offset: .2em; }
 footer .brand { color: var(--ink); font-size: 1.15rem; }
 
+.guide-band .guide-nav {
+  flex-wrap: wrap;
+  gap: .7rem clamp(1rem, 3vw, 2.1rem);
+  padding-block: .85rem;
+}
+.guide-nav a[aria-current="page"] {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+.guide {
+  max-inline-size: min(100%, calc(66ch + 2 * var(--gutter)));
+  padding-block: clamp(2rem, 6vw, 5rem);
+}
+.guide h1 { margin-block: .55rem .85rem; font-size: clamp(2.55rem, 7vw, 5.5rem); }
+.guide h2 { font-size: clamp(1.65rem, 4vw, 2.35rem); }
+.guide .lede { max-width: none; margin-bottom: 1.5rem; }
+.guide a { text-underline-offset: .15em; }
+.guide p + p, .guide h2 + p, .guide li + li, .guide-index + p { margin-top: .65rem; }
+.guide section + section {
+  border-top: 1px solid var(--line);
+  margin-top: 2rem;
+  padding-top: 1.6rem;
+}
+.guide .format-list { margin-block: 1.2rem; }
+.guide-actions > div { grid-template-columns: minmax(8rem, 1fr) 3fr; }
+
 @media (max-width: 56rem) {
   .hero, .formats { grid-template-columns: 1fr; }
   .plate { width: min(100%, 40rem); }

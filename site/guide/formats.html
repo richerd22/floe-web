@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="See supported Floe actions, fixed presets, batch behavior, and examples.">
+  <title>Actions &amp; presets — Floe guide</title>
+  <link rel="icon" href="../floe.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="page frame" id="top">
+    <a class="brand" href="../"><img src="../floe.svg" width="32" height="32" alt="">Floe</a>
+    <nav aria-label="Main">
+      <a class="nav-cta" href="../#waitlist">Join the waitlist <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <div class="guide-band band">
+    <nav class="page frame guide-nav" aria-label="Guide">
+      <a href="./">Overview</a>
+      <a href="./start.html">Get started</a>
+      <a href="./formats.html" aria-current="page">Actions &amp; presets</a>
+      <a href="./help.html">Privacy &amp; help</a>
+      <a href="./roadmap.html">Roadmap</a>
+    </nav>
+  </div>
+
+  <main class="page frame guide" id="main">
+    <p class="eyebrow"><span class="signal"></span> Field guide</p>
+    <h1>Actions &amp; presets</h1>
+    <p class="lede">Pick the right action for the file you have.</p>
+    <section>
+      <h2>Current actions</h2>
+      <p>Floe inspects the content, not just the filename, and shows actions that fit the file. For example, it does not offer an ordinary MP4 conversion for an existing MP4, but it can still offer Smaller MP4. Actual compatibility depends on the decoders and encoders built into macOS.</p>
+      <dl class="format-list guide-actions">
+        <div><dt>Images</dt><dd><strong>PNG, JPEG, HEIC, TIFF:</strong> re-encode the first frame in that format. <strong>Fit 1600 px / Fit 800 px:</strong> keep the source format if macOS can write it, fit to the named long-edge limit, and never upscale. <strong>Image to PDF:</strong> one page per accepted image, in drop order. ImageIO can read formats such as WebP; SVG is not supported. Image exports can retain EXIF and GPS data.</dd></div>
+        <div><dt>PDFs</dt><dd><strong>Pages to PNG:</strong> render visible annotations and the page crop area up to 2×, capped at 4096 pixels on the long edge. Floe writes numbered PNGs to a new pages folder. <strong>Compress PDF:</strong> optimize embedded images for screens; quality can drop, and Floe saves a copy only if it is smaller. Locked PDFs need an unlocked copy first.</dd></div>
+        <div><dt>Audio</dt><dd><strong>M4A:</strong> encode compatible audio as AAC; this is not a lossless ALAC conversion. <strong>WAV / AIFF:</strong> write PCM when the input supports it; existing integer PCM bit depth is retained, while floating-point input to AIFF is written as 24-bit integer PCM.</dd></div>
+        <div><dt>Video</dt><dd><strong>MP4 / MOV:</strong> export with the macOS high-quality preset. <strong>Smaller MP4:</strong> use a lighter preset; publish only if the result is smaller, has a lower video data rate, and is no larger in frame dimensions. <strong>Extract M4A:</strong> save AAC from a video with an enabled audio track. <strong>GIF (6 s max):</strong> a silent loop from the start of the enabled video track at 10 fps, capped at 480 pixels on the long edge.</dd></div>
+      </dl>
+    </section>
+    <section>
+      <h2>Presets and repeatable recipes</h2>
+      <p>The fit sizes, compression, and GIF settings are built-in presets. There are no editable presets, saved templates, custom encoder settings, or multi-step workflows in this version. These are examples you can repeat by hand:</p>
+      <ul>
+        <li><strong>Send a screenshot:</strong> use Fit 800 px to keep its writable source format and reduce its dimensions, or choose JPEG if file size matters more than transparency. JPEG replaces transparency with white.</li>
+        <li><strong>Assemble scanned pages:</strong> drag the scans together and use Image to PDF. Check the result’s page order before sharing.</li>
+        <li><strong>Share a short clip:</strong> choose GIF for a silent loop or Smaller MP4 for a smaller video. The latter can decline to save if it cannot improve on the original.</li>
+      </ul>
+    </section>
+    <section id="batches">
+      <h2>Batches and output</h2>
+      <p>The wheel offers an action if at least one file in the drop qualifies. Floe processes supported files in drop order, skips incompatible files, and reports failures. Image to PDF makes a single PDF named after the first accepted image.</p>
+      <p>Results normally go beside the input. If Floe cannot create its working folder there because of access restrictions, it tries Downloads. Existing filenames are left alone; Floe adds a number when needed. The progress panel offers Cancel, which stops unfinished work when the current operation can stop. Outputs already saved are kept, including when you cancel and quit.</p>
+    </section>
+  </main>
+
+  <footer class="page frame">
+    <p class="footer-credit"><a class="brand" href="#top"><img src="../floe.svg" width="28" height="28" alt="">Floe</a> <span>made with &lt;3 in boston, ma by <a href="https://thirdpolararch.com">third polar arch</a></span></p>
+    <nav class="footer-legal" aria-label="Legal">
+      <a href="https://thirdpolararch.com/terms">Terms</a>
+      <a href="https://thirdpolararch.com/privacy">Privacy</a>
+    </nav>
+  </footer>
+</body>
+</html>

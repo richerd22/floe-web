@@ -1,0 +1,49 @@
+import assert from "node:assert/strict";
+import { readFileSync, readdirSync, statSync } from "node:fs";
+import { test } from "node:test";
+
+const site = new URL("../site/", import.meta.url);
+const docs = ["index.html", ...readdirSync(new URL("guide/", site))
+  .filter((file) => file.endsWith(".html"))
+  .map((file) => `guide/${file}`)];
+const read = (file) => readFileSync(new URL(file, site), "utf8");
+
+test("landing page links to the guide and every guide page is in its navigation", () => {
+  assert.match(read("index.html"), /href="\.\/guide\/">Guide<\/a>/);
+  for (const file of docs.slice(1)) {
+    const nav = read(file).match(/<nav[^>]+aria-label="Guide">([\s\S]*?)<\/nav>/)?.[1];
+    assert.ok(nav, file);
+    for (const page of docs.slice(1)) {
+      const path = page === "guide/index.html" ? "./" : `./${page.split("/")[1]}`;
+      const link = `href="${path}"`;
+      assert.ok(nav.includes(page === file ? `${link} aria-current="page"` : link), `${file}: ${link}`);
+    }
+    assert.equal([...nav.matchAll(/aria-current="page"/g)].length, 1, file);
+  }
+});
+
+test("landing and guide pages reference existing local pages, assets and sections", () => {
+  for (const file of docs) {
+    for (const [, reference] of read(file).matchAll(/\b(?:href|src)="([^"]+)"/g)) {
+      const url = new URL(reference, new URL(file, site));
+      if (url.protocol !== "file:") continue;
+      const hash = url.hash.slice(1);
+      url.hash = "";
+      const target = reference.startsWith("/") ? new URL(reference.split("#")[0].slice(1), site) : url;
+      assert.ok(statSync(target, { throwIfNoEntry: false }), `${file}: ${reference}`);
+      if (hash) {
+        const document = statSync(target).isDirectory() ? new URL("index.html", target) : target;
+        assert.ok(readFileSync(document, "utf8").includes(`id="${hash}"`), `${file}: ${reference}`);
+      }
+    }
+  }
+});
+
+test("guide pages use the same footer as the landing page", () => {
+  const footer = (file) => read(file).match(/<footer\b[^>]*>[\s\S]*?<\/footer>/)?.[0];
+  const landing = footer("index.html");
+  assert.ok(landing);
+  for (const file of docs.slice(1)) {
+    assert.equal(footer(file)?.replace('src="../floe.svg"', 'src="./floe.svg"'), landing, file);
+  }
+});

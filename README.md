@@ -2,6 +2,8 @@
 
 The public website for Floe, a macOS file conversion utility from Third Polar Arch. The site is static and has no build dependencies.
 
+Read the [Floe guide](https://floe.cold.fyi/guide/) or edit the pages in [`site/guide/`](site/guide/).
+
 ## Preview
 
 From the repository root, run:

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="See what Floe does today and what would take longer to build.">
+  <title>Roadmap — Floe guide</title>
+  <link rel="icon" href="../floe.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="page frame" id="top">
+    <a class="brand" href="../"><img src="../floe.svg" width="32" height="32" alt="">Floe</a>
+    <nav aria-label="Main">
+      <a class="nav-cta" href="../#waitlist">Join the waitlist <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <div class="guide-band band">
+    <nav class="page frame guide-nav" aria-label="Guide">
+      <a href="./">Overview</a>
+      <a href="./start.html">Get started</a>
+      <a href="./formats.html">Actions &amp; presets</a>
+      <a href="./help.html">Privacy &amp; help</a>
+      <a href="./roadmap.html" aria-current="page">Roadmap</a>
+    </nav>
+  </div>
+
+  <main class="page frame guide" id="main">
+    <p class="eyebrow"><span class="signal"></span> Field guide</p>
+    <h1>Roadmap</h1>
+    <p class="lede">What works today and what takes longer.</p>
+    <section>
+      <h2>Available today</h2>
+      <p>The Finder-style wheel and menu bar picker use the same local conversion engine. Floe offers fixed conversion, resize, compression, audio-extraction, and GIF presets. It works with local file URLs and uses macOS codecs, so there is no separate engine to install.</p>
+    </section>
+    <section>
+      <h2>Future directions, not commitments</h2>
+      <p>These ideas are not in the current app and have no announced dates. The difficult part is making them as safe and predictable as a single conversion:</p>
+      <dl class="format-list guide-actions">
+        <div><dt>File actions and Shelf</dt><dd>Holding files across sessions or moving them means handling files that change, disappear, or become inaccessible, and making clear which operations are reversible.</dd></div>
+        <div><dt>Command palette</dt><dd>A keyboard-first interface would need to make valid actions discoverable for the current selection without conflicting with other apps’ shortcuts.</dd></div>
+        <div><dt>Saved templates and workflows</dt><dd>Chaining actions needs a way to check that each step accepts the previous output, explain partial failures, and cancel safely without replacing originals.</dd></div>
+        <div><dt>Capture</dt><dd>Capturing from the screen is a different input path with its own permission and privacy UX. Today Floe only converts files you provide.</dd></div>
+        <div><dt>Automation integrations</dt><dd>External callers would need clear limits on which actions and files they can use, plus predictable cancellation and error reporting. There is no shipped MCP integration.</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="page frame">
+    <p class="footer-credit"><a class="brand" href="#top"><img src="../floe.svg" width="28" height="28" alt="">Floe</a> <span>made with &lt;3 in boston, ma by <a href="https://thirdpolararch.com">third polar arch</a></span></p>
+    <nav class="footer-legal" aria-label="Legal">
+      <a href="https://thirdpolararch.com/terms">Terms</a>
+      <a href="https://thirdpolararch.com/privacy">Privacy</a>
+    </nav>
+  </footer>
+</body>
+</html>

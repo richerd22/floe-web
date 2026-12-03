@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Understand Floe’s macOS permissions, local processing, and common fixes.">
+  <title>Privacy &amp; help — Floe guide</title>
+  <link rel="icon" href="../floe.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="page frame" id="top">
+    <a class="brand" href="../"><img src="../floe.svg" width="32" height="32" alt="">Floe</a>
+    <nav aria-label="Main">
+      <a class="nav-cta" href="../#waitlist">Join the waitlist <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <div class="guide-band band">
+    <nav class="page frame guide-nav" aria-label="Guide">
+      <a href="./">Overview</a>
+      <a href="./start.html">Get started</a>
+      <a href="./formats.html">Actions &amp; presets</a>
+      <a href="./help.html" aria-current="page">Privacy &amp; help</a>
+      <a href="./roadmap.html">Roadmap</a>
+    </nav>
+  </div>
+
+  <main class="page frame guide" id="main">
+    <p class="eyebrow"><span class="signal"></span> Field guide</p>
+    <h1>Privacy &amp; help</h1>
+    <p class="lede">Know what Floe accesses and what to check if something fails.</p>
+    <section>
+      <h2>Privacy and permissions</h2>
+      <p>Floe runs conversions on your Mac using macOS image, PDF, audio, and video frameworks. No conversion account, external conversion service, or additional codec engine is needed. The app reads selected or dragged files and writes copies and temporary working files. Files stored in a synced folder may still sync through the service that manages that folder.</p>
+      <dl class="format-list guide-actions">
+        <div><dt>Files and Folders</dt><dd>macOS can prompt when Floe reads or saves in a protected location, such as Desktop, Documents, or Downloads. Allow access only for a location you want Floe to use, or move the file to an accessible folder. Review access in <strong>System Settings → Privacy &amp; Security → Files and Folders</strong>.</dd></div>
+        <div><dt>Other permissions</dt><dd>Floe does not require Accessibility, Input Monitoring, Screen Recording, camera, microphone, or Full Disk Access for the documented features. The wheel uses mouse and modifier state during Finder-style drags; the two shortcuts are registered with macOS. An approval in Privacy &amp; Security for a trusted unnotarized build is a separate launch decision, not a file permission.</dd></div>
+        <div><dt>Website waitlist</dt><dd>The website’s optional waitlist is separate from conversion. If you submit your email for launch updates, the form sends it to Buttondown. Follow the instructions there to confirm your signup. Conversion files are not part of signup.</dd></div>
+      </dl>
+    </section>
+    <section>
+      <h2>Troubleshooting and FAQ</h2>
+      <h3>Why doesn’t the wheel appear?</h3>
+      <p>Check that Floe is running and the wheel is enabled in Settings. Start the drag before pressing Shift and give Floe time to inspect the file. If dragging from the Downloads stack in the Dock, open Downloads in Finder and start there. Try <strong>Convert File…</strong> to see whether the file is readable or has any eligible actions.</p>
+      <h3>Why is a format missing, or why did export fail?</h3>
+      <p>Action eligibility depends on the file’s content and enabled tracks. Download cloud placeholders fully and try opening the file in Preview or QuickTime Player. If a PDF is locked, unlock it in Preview and save an unlocked copy you are allowed to use. A file that opens in another app can still use a codec macOS cannot export. Try a fresh copy or a different format.</p>
+      <h3>Where is my output?</h3>
+      <p>Choose <strong>Reveal in Finder</strong> in the conversion panel to locate saved files. The panel can also report a Downloads fallback or an error. If nothing saved, check available disk space and file access. Compression may leave no output because the original was already compact.</p>
+      <h3>Does Floe remove private metadata?</h3>
+      <p>No. Supported image exports can preserve information such as EXIF and GPS. Check a copy’s metadata with a dedicated tool before sharing it if that information is sensitive.</p>
+      <h3>Can another app trigger a conversion automatically?</h3>
+      <p>Currently integration means dragging local files from Finder or another app that supplies file URLs, or choosing a file from the picker. There is no Floe Shortcuts action, plug-in system, or automation API in this version.</p>
+    </section>
+  </main>
+
+  <footer class="page frame">
+    <p class="footer-credit"><a class="brand" href="#top"><img src="../floe.svg" width="28" height="28" alt="">Floe</a> <span>made with &lt;3 in boston, ma by <a href="https://thirdpolararch.com">third polar arch</a></span></p>
+    <nav class="footer-legal" aria-label="Legal">
+      <a href="https://thirdpolararch.com/terms">Terms</a>
+      <a href="https://thirdpolararch.com/privacy">Privacy</a>
+    </nav>
+  </footer>
+</body>
+</html>

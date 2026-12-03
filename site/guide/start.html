@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Install Floe on Apple silicon and make your first conversion with Finder or the menu bar.">
+  <title>Get started — Floe guide</title>
+  <link rel="icon" href="../floe.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="page frame" id="top">
+    <a class="brand" href="../"><img src="../floe.svg" width="32" height="32" alt="">Floe</a>
+    <nav aria-label="Main">
+      <a class="nav-cta" href="../#waitlist">Join the waitlist <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <div class="guide-band band">
+    <nav class="page frame guide-nav" aria-label="Guide">
+      <a href="./">Overview</a>
+      <a href="./start.html" aria-current="page">Get started</a>
+      <a href="./formats.html">Actions &amp; presets</a>
+      <a href="./help.html">Privacy &amp; help</a>
+      <a href="./roadmap.html">Roadmap</a>
+    </nav>
+  </div>
+
+  <main class="page frame guide" id="main">
+    <p class="eyebrow"><span class="signal"></span> Field guide</p>
+    <h1>Get started</h1>
+    <p class="lede">Install and make your first conversion.</p>
+    <section>
+      <h2>Install Floe</h2>
+      <p>You need an Apple silicon Mac (M1 or later) with macOS 14 or later. If you already have a trusted Floe ZIP, unzip it, move <strong>Floe.app</strong> to Applications, and open it. The <a href="../#waitlist">public site</a> is for launch updates, not app downloads.</p>
+      <h3>If macOS blocks an unnotarized build</h3>
+      <p>Only proceed if you trust where the build came from. On macOS 15 and later, attempt to open Floe once and dismiss the warning. Then open <strong>System Settings → Privacy &amp; Security</strong>, scroll to the security section, choose <strong>Open Anyway</strong>, and confirm. This approves that app; it does not turn off Gatekeeper. If the button is missing, try opening Floe again. If your Mac is managed, ask your administrator rather than bypassing its policy.</p>
+    </section>
+    <section>
+      <h2>Find Floe</h2>
+      <p>Floe opens Settings when it launches. The snowflake in the menu bar is how you get back to it; there is no Dock icon. Settings lets you turn <strong>Show the drag wheel</strong> off without disabling the file picker. Choose <strong>Quit Floe</strong> from the menu to stop it.</p>
+    </section>
+    <section>
+      <h2>Try the wheel</h2>
+      <ol>
+        <li>In Finder, start dragging a PNG. You can also drag from another app if it supplies actual local file URLs.</li>
+        <li>After the drag starts, hold <kbd>Shift</kbd> until the wheel appears near the pointer. You can let go of Shift once it opens.</li>
+        <li>Move onto <strong>JPEG</strong> and drop. Press <kbd>Esc</kbd> to dismiss the wheel, or drop outside it to leave the drop to the app underneath.</li>
+        <li>Wait for the conversion panel to finish. Look next to the PNG for the new JPEG, or in Downloads if Floe says it saved there.</li>
+      </ol>
+      <p>You can select and drag several files to apply an action to the batch. For image-to-PDF, the drop order becomes the page order. See <a href="./formats.html#batches">batches and output</a> for what is kept when you cancel.</p>
+    </section>
+    <section>
+      <h2>Use the picker instead</h2>
+      <p>Choose <strong>Convert File…</strong> from the menu bar or press <kbd>⌥⌘O</kbd>. Choose one file, select a format with the arrow keys or pointer, and confirm with Return or <strong>Convert</strong>. To reopen Settings, use the menu or <kbd>⌥⌘,</kbd>. Close Settings with <kbd>Esc</kbd> or <kbd>⌘W</kbd> without quitting Floe. If another app has taken a shortcut, use the menu instead.</p>
+    </section>
+  </main>
+
+  <footer class="page frame">
+    <p class="footer-credit"><a class="brand" href="#top"><img src="../floe.svg" width="28" height="28" alt="">Floe</a> <span>made with &lt;3 in boston, ma by <a href="https://thirdpolararch.com">third polar arch</a></span></p>
+    <nav class="footer-legal" aria-label="Legal">
+      <a href="https://thirdpolararch.com/terms">Terms</a>
+      <a href="https://thirdpolararch.com/privacy">Privacy</a>
+    </nav>
+  </footer>
+</body>
+</html>
