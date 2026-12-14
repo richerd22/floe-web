@@ -307,3 +307,5 @@ footer .brand { color: var(--ink); font-size: 1.15rem; }
   .format-list > div { grid-template-columns: 1fr; gap: .3rem; }
   footer { flex-wrap: wrap; }
 }
+
+.band .format-list { margin-top: 1.75rem; }

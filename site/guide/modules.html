@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Every optional Floe module: what it does, how to open it, and which macOS permission it asks for.">
+  <title>Modules — Floe guide</title>
+  <link rel="icon" href="../floe.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="page frame" id="top">
+    <a class="brand" href="../"><img src="../floe.svg" width="32" height="32" alt="">Floe</a>
+    <nav aria-label="Main">
+      <a class="nav-cta" href="../#waitlist">Join the waitlist <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <div class="guide-band band">
+    <nav class="page frame guide-nav" aria-label="Guide">
+      <a href="./">Overview</a>
+      <a href="./start.html">Get started</a>
+      <a href="./modules.html" aria-current="page">Modules</a>
+      <a href="./customize.html">Customize</a>
+      <a href="./formats.html">Actions &amp; presets</a>
+      <a href="./help.html">Help &amp; FAQ</a>
+      <a href="./privacy.html">Privacy</a>
+      <a href="./roadmap.html">Roadmap</a>
+    </nav>
+  </div>
+
+  <main class="page frame guide" id="main">
+    <p class="eyebrow"><span class="signal"></span> Field guide</p>
+    <h1>Modules</h1>
+    <p class="lede">Turn on only what you need. Everything here starts off.</p>
+    <section id="basics">
+      <h2>How modules work</h2>
+      <p>Open <strong>Settings → Modules</strong> to see every module with a short summary. <strong>File Actions · Drift Bar</strong> and <strong>Job Workspace</strong> are core and always available. Every other module starts off. Turning one on never shows a permission prompt; a module asks macOS only when you first use a feature that needs it, and the rest of Floe keeps working if you decline.</p>
+      <p>Each module opens from the snowflake menu. Many can also have their own menu bar item, a floating panel or window, a Dock entry, and a global shortcut; see <a href="./customize.html#placement">placement and shortcuts</a>. <strong>Pause all modules</strong> in the snowflake menu stops optional modules without forgetting which ones you turned on.</p>
+    </section>
+    <section id="files">
+      <h2>Files and conversions</h2>
+      <h3 id="drift">File Actions · Drift Bar</h3>
+      <p>Convert, crop, compress, and hand off files from a drag or the picker. It is always on.</p>
+      <ul>
+        <li>Start dragging files in Finder, then press <kbd>Shift</kbd>, <kbd>Command</kbd>, or <kbd>Control</kbd> to open the Floating Drift Bar.</li>
+        <li>Or choose <strong>Open Files…</strong> (<kbd>⌥⌘O</kbd>) from the snowflake menu.</li>
+        <li>See <a href="./formats.html">Actions &amp; presets</a> for every action.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none for files you choose. macOS can ask before Floe reads or saves in protected folders such as Desktop, Documents, or Downloads.</p>
+      <h3 id="jobs">Job Workspace</h3>
+      <p>Inspect running and past batches, retry failed files, check undo steps, and export history.</p>
+      <ul>
+        <li>Open it from the snowflake menu. Select a job to see each file’s result.</li>
+        <li><strong>Retry Failed Only</strong> or <strong>Retry All Inputs</strong> runs a batch again; <strong>Undo Step</strong> and <strong>Undo All Safe Steps</strong> reverse recorded file changes after checking the files haven’t changed.</li>
+        <li>Set history retention and opt-in completion notifications in its settings. Export history as CSV or JSON.</li>
+      </ul>
+      <p><strong>Permissions:</strong> notifications only if you turn them on.</p>
+      <h3 id="workflows">Workflows and Watch Folders</h3>
+      <p>Chain up to eight actions into a saved recipe, preview the outputs, and run it on files or folders you choose.</p>
+      <ul>
+        <li>Drop files into the window or choose them, then preview which files each step will use before you run it. Only the final outputs are saved, and the run can be undone from the Activity Ledger.</li>
+        <li>In <strong>Watch Folders</strong>, pair a folder with a recipe. New rules start in dry run, which only logs what would happen. Turn dry run off to process new files automatically; files already in the folder are left alone.</li>
+        <li>Export a recipe as JSON to reuse or share it.</li>
+      </ul>
+      <p><strong>Permissions:</strong> macOS may ask before Floe reads a protected folder you choose.</p>
+      <h3 id="archives">Archive Tools</h3>
+      <p>Inspect and extract ZIP, TAR, TAR.GZ, GZIP, and RAR files without changing the original.</p>
+      <ul>
+        <li><strong>Inspect</strong> verifies and lists the contents; <strong>Extract</strong> writes to a new folder next to the archive.</li>
+        <li>While it is on, the Drift Bar also offers <strong>Inspect Archive</strong> and <strong>Extract Archive</strong> under Prepare.</li>
+        <li>Floe refuses unsafe paths, links, encrypted entries, and archives that would expand to more than 16 GiB or 10,000 entries.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none.</p>
+      <h3 id="formats">Formats</h3>
+      <p>See which image, audio, and video conversions this Mac can do natively, with metadata, transparency, and animation support for each format.</p>
+      <ul>
+        <li>Pick a kind of media and filter by format, extension, or framework.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none. It only reads system capabilities.</p>
+      <h3 id="external-tools">External Tools</h3>
+      <p>Add conversions from ffmpeg or pandoc if you have installed them yourself. Floe doesn’t bundle or download either tool.</p>
+      <ul>
+        <li>Use <strong>Get ffmpeg</strong> or <strong>Get pandoc</strong> to open the official instructions, then <strong>Rescan</strong>, or <strong>Choose…</strong> a program you trust.</li>
+        <li>ffmpeg adds WebM, H.264 MP4, and MP3 actions, depending on its encoders. pandoc adds Word and HTML output from Markdown, text, HTML, or Word files.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none.</p>
+      <h3 id="shelf">Shelf</h3>
+      <p>Stage files, links, and notes for their next stop.</p>
+      <ul>
+        <li>Drop items on the shelf or choose <strong>Add Files</strong>. Files stay as references, so nothing is duplicated unless you choose <strong>Keep a Copy</strong>.</li>
+        <li>Make named shelves, drag everything out at once, zip or AirDrop a batch, or pin a folder to send items to.</li>
+        <li><strong>Grab → Last Download</strong> and <strong>Grab → Last Capture</strong> add your newest download or screenshot. Optional edge targets and a shake gesture make the shelf appear during a drag.</li>
+        <li>Items stay until you remove them, or clear after an hour, a day, or when Floe quits.</li>
+      </ul>
+      <p><strong>Permissions:</strong> macOS may ask before Shelf reads Downloads or your screenshot folder.</p>
+    </section>
+    <section id="capture">
+      <h2>Screen and camera</h2>
+      <h3 id="snap">Snap</h3>
+      <p>Capture an area, window, or display, then mark it up, clean it, and share it.</p>
+      <ul>
+        <li>Capture an area, a window, a display, or your last area. <strong>Text / Codes</strong> copies recognized text and QR or barcode contents.</li>
+        <li>Make a scrolling capture by adding frames as you scroll.</li>
+        <li>Copy, drag, save, pin, or mark up the result. <strong>Redact</strong> removes pixels; blur and pixelate are only visual.</li>
+        <li><strong>Clean for Sharing</strong> strips metadata, blurs detected faces, and masks detected email addresses and common credentials. Detection can miss things, so check the result.</li>
+      </ul>
+      <p><strong>Permissions:</strong> Screen Recording the first time you capture.</p>
+      <h3 id="pick">Pick</h3>
+      <p>Sample any color on screen, keep palettes, and measure distances in pixels.</p>
+      <ul>
+        <li><strong>Sample Screen Color</strong>, then copy HEX, RGB, HSL, SwiftUI, or CSS.</li>
+        <li>Save colors to named palettes. History and palettes stay on your Mac.</li>
+        <li><strong>Start Ruler</strong> freezes the display under the pointer so you can drag to measure width, height, and diagonal.</li>
+      </ul>
+      <p><strong>Permissions:</strong> Screen Recording only for the ruler. Color sampling needs no permission.</p>
+      <h3 id="mirror">Mirror</h3>
+      <p>Check your framing, lighting, and microphone before a call.</p>
+      <ul>
+        <li>Open it from the snowflake menu, its menu bar item, or a shortcut (Control-Option-M is suggested). The camera starts only while Mirror is open.</li>
+        <li>Choose the camera, shape, and size; toggle mirroring, a framing grid, and lighting hints. <strong>Pin</strong> keeps a floating bubble on screen.</li>
+        <li><strong>Check before calls</strong> offers a peek when a supported call app starts using the microphone. Close Mirror before sharing your screen in another app.</li>
+      </ul>
+      <p><strong>Permissions:</strong> Camera when you first open Mirror, Microphone only for the level meter. No audio or video is saved unless you save a still.</p>
+      <h3 id="capture-core">Capture Core</h3>
+      <p>Test Floe’s local recording engine: microphone, Mac or app audio, and on-device transcription. It is meant for testing and has no menu bar item.</p>
+      <ul>
+        <li>Select sources and press Start. Recordings and transcripts stay on your Mac and can be exported as audio, text, SRT, or Markdown.</li>
+        <li>Tell people before you record them.</li>
+      </ul>
+      <p><strong>Permissions:</strong> Microphone, System Audio Recording (or Screen Recording on macOS 14.0–14.3), and Speech Recognition, each only when you start a capture that needs it. Transcription runs on device.</p>
+    </section>
+    <section id="desktop">
+      <h2>Windows, Spaces, and the menu bar</h2>
+      <h3 id="tiles">Tiles</h3>
+      <p>Snap windows to halves, thirds, quarters, grids, and your own layouts.</p>
+      <ul>
+        <li>Choose <strong>Arrange Window…</strong> from the menu, or drag a window to a screen edge or corner.</li>
+        <li>No shortcut is set until you record one or choose <strong>Use Suggested</strong> (Control-Option with arrows and letters). Pressing a half shortcut again cycles through ½, ⅔, and ⅓.</li>
+        <li>Draw your own layouts on a grid, set gaps, and list apps Tiles should leave alone.</li>
+      </ul>
+      <p><strong>Permissions:</strong> Accessibility the first time you use it. Tiles reads window positions only, never their contents or your keystrokes.</p>
+      <h3 id="spaces">Spaces</h3>
+      <p>See your current desktop or full-screen Space in the menu bar and give desktops names.</p>
+      <ul>
+        <li>Click the item to see every display’s Spaces and rename them with the pencil.</li>
+        <li>Choose numbers, names, dots, or rectangles, and adjust fonts, borders, colors, and layout.</li>
+        <li>Optional direct switching and automation links are off until you turn them on.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none to show or name Spaces. Direct switching asks for Accessibility.</p>
+      <h3 id="tuck">Tuck</h3>
+      <p>Hide menu bar items you rarely use without quitting their apps.</p>
+      <ul>
+        <li>Choose <strong>Show All Items</strong>, then hold <kbd>Command</kbd> and drag items to the left of Tuck’s divider.</li>
+        <li>Click Tuck’s arrow, use its shortcut, or hover to reveal them. An optional always-hidden section keeps items out of sight until you show all.</li>
+        <li>Optional compact spacing changes a system setting, which Tuck restores when turned off.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none.</p>
+      <h3 id="clock">Clock</h3>
+      <p>Show the time, world clocks, a calendar, and timers in the menu bar.</p>
+      <ul>
+        <li>Choose 12- or 24-hour time, with or without seconds, and add time zones under <strong>World</strong>.</li>
+        <li>Browse months under <strong>Calendar</strong>. <strong>Show Calendar Events</strong> is optional.</li>
+        <li>Start a countdown or a 25-minute focus timer under <strong>Timer</strong>.</li>
+      </ul>
+      <p><strong>Permissions:</strong> Calendars only if you choose Show Calendar Events. Floe reads events for display and never changes them.</p>
+      <h3 id="glance">Glance</h3>
+      <p>See CPU, memory, storage, network, or battery in the menu bar.</p>
+      <ul>
+        <li>Click it for all readings and the top processes by CPU or memory.</li>
+        <li>Choose the update interval and optional threshold alerts.</li>
+      </ul>
+      <p><strong>Permissions:</strong> notifications only if you want alerts outside Glance.</p>
+    </section>
+    <section id="productivity">
+      <h2>Productivity</h2>
+      <h3 id="command-palette">Command Palette</h3>
+      <p>Search every enabled Floe command and run file tools on your clipboard or Finder selection.</p>
+      <ul>
+        <li>Open it from the menu or a shortcut (<kbd>⌥⌘K</kbd> is suggested). Type, use the arrow keys, and press Return.</li>
+        <li><strong>Clipboard</strong> (<kbd>⌘1</kbd>) converts copied files, images, or text. <strong>Finder selection</strong> (<kbd>⌘2</kbd>) acts on selected files.</li>
+        <li>Optional marketing tools build UTM links, meta tags, and slugs.</li>
+      </ul>
+      <p><strong>Permissions:</strong> Finder Automation the first time you use Finder selection.</p>
+      <h3 id="clipboard-history">Clipboard History</h3>
+      <p>Find, pin, and reuse things you copied.</p>
+      <ul>
+        <li>Search, filter by type, and pin items. Select an item to copy it again.</li>
+        <li>Save text snippets with <code>{{date}}</code> and <code>{{clipboard}}</code> placeholders.</li>
+        <li>Pause capture, ignore apps, set how many items to keep (100 by default), or clear history when Floe quits. Items marked concealed, such as passwords from password managers, are skipped.</li>
+      </ul>
+      <p><strong>Permissions:</strong> Accessibility only if you turn on Auto-paste.</p>
+      <h3 id="jot">Jot</h3>
+      <p>Keep a few quick notes on this Mac.</p>
+      <ul>
+        <li>Open it from the menu or with <kbd>⌃⌥J</kbd> once you turn that shortcut on. Notes save as you type.</li>
+        <li>Choose Plain Text or Markdown, and use <strong>Export…</strong> to save a note as a file.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none.</p>
+    </section>
+    <section id="system">
+      <h2>System tools</h2>
+      <h3 id="switchboard">Switchboard</h3>
+      <p>Quick controls for Keep Awake, Dark Mode, hidden files, desktop icons, microphone mute, Focus, Eject All Disks, Empty Trash, Lock Screen, and Keyboard Cleaning.</p>
+      <ul>
+        <li>Choose which controls appear and give any of them a shortcut.</li>
+        <li>Destructive actions always ask first. Floe restores what it changed when you turn Switchboard off or quit.</li>
+      </ul>
+      <p><strong>Permissions:</strong> Automation for System Events or Finder for some controls, and Accessibility for Keyboard Cleaning or Lock Screen on some macOS versions, each asked when you first use that control.</p>
+      <h3 id="system-info">System Info</h3>
+      <p>Inspect this Mac, its displays, storage, and network, or run a diagnostic.</p>
+      <ul>
+        <li>Diagnostics include local connections, Folder Breakdown, Disk Speed, Network Quality, and a Dead Pixel test.</li>
+        <li>Copy or save a plain-text report. It can include network addresses and your Wi-Fi name, so review it before sharing.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none. Network Quality uses Apple’s internet test and only runs when you confirm.</p>
+      <h3 id="maintenance">Maintenance</h3>
+      <p>Review system preferences, login items, app leftovers, and local logs.</p>
+      <ul>
+        <li>Nothing changes until you confirm. Removed items go to the Trash, and reversible changes can be restored from <strong>History</strong>.</li>
+        <li>Make a support ZIP from the logs you see; it redacts your home folder and account name, and Floe never uploads it.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none beyond the macOS folder prompts for the items you choose.</p>
+    </section>
+    <section id="developers">
+      <h2>For developers</h2>
+      <h3 id="mcp">MCP Server</h3>
+      <p>Let a trusted local MCP client list, preview, and run Floe actions and saved workflows.</p>
+      <ul>
+        <li>Copy the client configuration from the module’s settings into your MCP client. The client starts Floe’s bundled tool directly; Floe doesn’t open a network port.</li>
+        <li>Turn off <strong>Allow run tools</strong> to allow previews only. Runs never overwrite files and can be undone in the Activity Ledger.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none.</p>
+    </section>
+  </main>
+
+  <footer class="page frame">
+    <p class="footer-credit"><a class="brand" href="#top"><img src="../floe.svg" width="28" height="28" alt="">Floe</a> <span>made with &lt;3 in boston, ma by <a href="https://thirdpolararch.com">third polar arch</a></span></p>
+    <nav class="footer-legal" aria-label="Legal">
+      <a href="https://thirdpolararch.com/terms">Terms</a>
+      <a href="https://thirdpolararch.com/privacy">Privacy</a>
+    </nav>
+  </footer>
+</body>
+</html>

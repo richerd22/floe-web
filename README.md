@@ -4,6 +4,18 @@ The public website for Floe, a macOS file conversion utility from Third Polar Ar
 
 Read the [Floe guide](https://floe.cold.fyi/guide/) or edit the pages in [`site/guide/`](site/guide/).
 
+| Page | Covers |
+| --- | --- |
+| `start.html` | Requirements, DMG install, first launch, Drift Bar, picker |
+| `modules.html` | Every module: what it does, how to open it, the permission it asks for |
+| `customize.html` | General settings, Drift Bar, placement, shortcuts, backups, uninstall |
+| `formats.html` | Actions, presets, Social Studio, Workflows, batches and undo |
+| `help.html` | FAQ, troubleshooting and the support contact (`#contact`) |
+| `privacy.html` | The app's privacy policy |
+| `roadmap.html` | Available today, in progress, later |
+
+The site stays waitlist-first: it links no download (a test enforces this). For the Mac App Store listing, use `https://floe.cold.fyi/guide/privacy.html` as the privacy policy URL and `https://floe.cold.fyi/guide/help.html#contact` as the support URL. Keep module pages in step with the app's handbook when a module ships or changes, and describe only shipped features outside the roadmap.
+
 ## Preview
 
 From the repository root, run:

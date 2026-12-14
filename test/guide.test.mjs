@@ -54,3 +54,25 @@ test("public copy describes the Drift Bar, not the retired wheel", () => {
   }
   assert.match(read("guide/start.html"), /Drag <strong>Floe<\/strong> onto <strong>Applications<\/strong>/);
 });
+
+test("the site stays waitlist-first and links no download", () => {
+  for (const file of docs) {
+    assert.doesNotMatch(read(file), /\/download\b|\.dmg"/, file);
+    assert.match(read(file), /#waitlist"/, file);
+  }
+});
+
+test("App Store listing pages exist: privacy policy and support contact", () => {
+  assert.match(read("guide/privacy.html"), /doesn’t collect your data/);
+  assert.match(read("guide/privacy.html"), /mailto:hello@thirdpolararch\.com/);
+  assert.match(read("guide/help.html"), /id="contact"[\s\S]*mailto:hello@thirdpolararch\.com/);
+});
+
+test("the modules guide covers every shipped module", () => {
+  const modules = read("guide/modules.html");
+  for (const id of ["drift", "jobs", "workflows", "archives", "formats", "external-tools", "shelf", "snap", "pick",
+    "mirror", "capture-core", "tiles", "spaces", "tuck", "clock", "glance", "command-palette", "clipboard-history",
+    "jot", "switchboard", "system-info", "maintenance", "mcp"]) {
+    assert.ok(modules.includes(`<h3 id="${id}">`), id);
+  }
+});

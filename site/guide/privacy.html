@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Floe’s privacy policy: no account, analytics, or tracking. Files stay on your Mac. What uses the network, which permissions each feature asks for, and what is stored locally.">
+  <title>Privacy — Floe guide</title>
+  <link rel="icon" href="../floe.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="page frame" id="top">
+    <a class="brand" href="../"><img src="../floe.svg" width="32" height="32" alt="">Floe</a>
+    <nav aria-label="Main">
+      <a class="nav-cta" href="../#waitlist">Join the waitlist <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <div class="guide-band band">
+    <nav class="page frame guide-nav" aria-label="Guide">
+      <a href="./">Overview</a>
+      <a href="./start.html">Get started</a>
+      <a href="./modules.html">Modules</a>
+      <a href="./customize.html">Customize</a>
+      <a href="./formats.html">Actions &amp; presets</a>
+      <a href="./help.html">Help &amp; FAQ</a>
+      <a href="./privacy.html" aria-current="page">Privacy</a>
+      <a href="./roadmap.html">Roadmap</a>
+    </nav>
+  </div>
+
+  <main class="page frame guide" id="main">
+    <p class="eyebrow"><span class="signal"></span> Field guide</p>
+    <h1>Privacy</h1>
+    <p class="lede">Floe works on your Mac and collects nothing about you.</p>
+    <section id="summary">
+      <h2>The short version</h2>
+      <p>Floe doesn’t collect your data. It has no account, no analytics, no advertising, and no tracking. Files are processed on your Mac with macOS frameworks and never uploaded by Floe. This policy covers the Floe app; the website’s waitlist is described below, and <a href="https://thirdpolararch.com/privacy">Third Polar Arch’s privacy policy</a> covers its other sites.</p>
+    </section>
+    <section id="files">
+      <h2>Your files</h2>
+      <p>Floe reads only the files you drag, choose, or explicitly point it at, such as a watched folder or a shelf item. It writes new copies and temporary working files and never overwrites your originals. Image conversions can keep metadata such as location; use Floe’s metadata and cleaning actions if you need it removed. Files saved to a synced folder may be synced by that service.</p>
+    </section>
+    <section id="network">
+      <h2>When Floe uses the network</h2>
+      <ul>
+        <li><strong>Updates:</strong> the direct download checks Floe’s update feed for new signed releases. The request includes Floe’s version, as standard update checks do, and no information about you or your files. A Mac App Store copy updates through the App Store instead.</li>
+        <li><strong>Network Quality</strong> in System Info runs Apple’s internet speed test, only when you confirm.</li>
+        <li><strong>Links you open:</strong> buttons such as Get ffmpeg open a web page in your browser.</li>
+        <li>Nothing else. File conversions, transcription, text recognition, and face detection run on device.</li>
+      </ul>
+    </section>
+    <section id="permissions">
+      <h2>macOS permissions</h2>
+      <p>Floe asks for a permission only when you use a feature that needs it, and you can turn it off at any time in <strong>System Settings → Privacy &amp; Security</strong>.</p>
+      <dl class="format-list guide-actions">
+        <div><dt>Screen Recording</dt><dd>Snap captures and Pick’s ruler. Captures stay on your Mac; the ruler’s snapshot is kept in memory and never saved.</dd></div>
+        <div><dt>Camera and Microphone</dt><dd>Mirror’s preview and level meter, and Capture Core recordings. Mirror saves nothing unless you save a still.</dd></div>
+        <div><dt>System Audio and Speech Recognition</dt><dd>Capture Core only. Transcription runs on device.</dd></div>
+        <div><dt>Accessibility</dt><dd>Tiles, Spaces direct switching, Clipboard History auto-paste, and some Switchboard controls. Floe doesn’t record keystrokes.</dd></div>
+        <div><dt>Automation</dt><dd>Command Palette’s Finder selection and some Switchboard controls.</dd></div>
+        <div><dt>Calendars</dt><dd>Clock’s optional event list. Events are read for display only.</dd></div>
+        <div><dt>Notifications</dt><dd>Optional alerts from Job Workspace and Glance.</dd></div>
+      </dl>
+    </section>
+    <section id="storage">
+      <h2>What stays on your Mac</h2>
+      <p>Settings are stored in Floe’s preferences. Notes, clipboard history, palettes, shelf items, job history, and recordings are stored under <code>~/Library/Application Support/Floe</code> and never leave your Mac unless you export them. Clipboard History skips items marked as concealed. Settings backups, reports, support ZIPs, and exports are files you create and share yourself; Floe never sends them anywhere.</p>
+    </section>
+    <section id="waitlist">
+      <h2>Website waitlist</h2>
+      <p>If you join the waitlist on this site, your email address is sent to Third Polar Arch’s signup service to send you Floe launch updates. It isn’t connected to the app and never receives your files. To be removed, email <a href="mailto:hello@thirdpolararch.com">hello@thirdpolararch.com</a>.</p>
+    </section>
+    <section id="children-changes">
+      <h2>Children, changes, and contact</h2>
+      <p>Floe isn’t directed at children and collects no personal information from anyone. If this policy changes, we’ll update this page. Questions: <a href="mailto:hello@thirdpolararch.com">hello@thirdpolararch.com</a>.</p>
+    </section>
+  </main>
+
+  <footer class="page frame">
+    <p class="footer-credit"><a class="brand" href="#top"><img src="../floe.svg" width="28" height="28" alt="">Floe</a> <span>made with &lt;3 in boston, ma by <a href="https://thirdpolararch.com">third polar arch</a></span></p>
+    <nav class="footer-legal" aria-label="Legal">
+      <a href="https://thirdpolararch.com/terms">Terms</a>
+      <a href="https://thirdpolararch.com/privacy">Privacy</a>
+    </nav>
+  </footer>
+</body>
+</html>

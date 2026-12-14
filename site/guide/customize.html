@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Set up Floe the way you work: Dock and login options, modules, placement, shortcuts, backups, and per-module settings.">
+  <title>Customize — Floe guide</title>
+  <link rel="icon" href="../floe.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="page frame" id="top">
+    <a class="brand" href="../"><img src="../floe.svg" width="32" height="32" alt="">Floe</a>
+    <nav aria-label="Main">
+      <a class="nav-cta" href="../#waitlist">Join the waitlist <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <div class="guide-band band">
+    <nav class="page frame guide-nav" aria-label="Guide">
+      <a href="./">Overview</a>
+      <a href="./start.html">Get started</a>
+      <a href="./modules.html">Modules</a>
+      <a href="./customize.html" aria-current="page">Customize</a>
+      <a href="./formats.html">Actions &amp; presets</a>
+      <a href="./help.html">Help &amp; FAQ</a>
+      <a href="./privacy.html">Privacy</a>
+      <a href="./roadmap.html">Roadmap</a>
+    </nav>
+  </div>
+
+  <main class="page frame guide" id="main">
+    <p class="eyebrow"><span class="signal"></span> Field guide</p>
+    <h1>Customize</h1>
+    <p class="lede">Choose what Floe shows, where it lives, and how you open it.</p>
+    <section id="general">
+      <h2>General settings</h2>
+      <p>Open Settings from the snowflake menu or with <kbd>⌥⌘,</kbd>, then choose <strong>General</strong>.</p>
+      <dl class="format-list guide-actions">
+        <div><dt>Show Floe in the Dock</dt><dd>Off by default, so Floe lives only in the menu bar. When it’s on, <strong>Dock click opens…</strong> chooses what clicking the icon opens, and the Dock menu lists enabled modules.</dd></div>
+        <div><dt>Launch at login</dt><dd>Starts Floe when you log in. You can also review it in <strong>System Settings → General → Login Items</strong>.</dd></div>
+        <div><dt>Custom compression limit</dt><dd>The size used by the <strong>Custom</strong> compression action under Send. The default is 50 MB.</dd></div>
+        <div><dt>Export and import settings</dt><dd><strong>Export Settings…</strong> saves your module choices and preferences as a JSON file; <strong>Import Settings…</strong> restores them on this or another Mac. A backup never grants permissions or adds login items. Notes, clipboard history, palettes, and shelf items aren’t included.</dd></div>
+      </dl>
+    </section>
+    <section id="drift">
+      <h2>Drift Bar</h2>
+      <ul>
+        <li>Open the bar by pressing <kbd>Shift</kbd>, <kbd>Command</kbd>, or <kbd>Control</kbd> after you start dragging.</li>
+        <li>Turn off <strong>Show the Floating Drift Bar</strong> on the File Actions page in <strong>Settings → Modules</strong> if you only want the picker. <strong>Open Files…</strong> keeps working.</li>
+        <li>Choose arrow keys and Return to pick an action from the keyboard, and <kbd>Esc</kbd> to dismiss the bar.</li>
+      </ul>
+    </section>
+    <section id="modules">
+      <h2>Choose your modules</h2>
+      <p>The <strong>Modules</strong> gallery lists every module with a switch. Turn on what you’ll use and leave the rest off; disabled modules hold no shortcuts, menu bar items, or background work. Each enabled module gets its own settings page below its switch. See <a href="./modules.html">Modules</a> for what each one does.</p>
+    </section>
+    <section id="placement">
+      <h2>Placement and shortcuts</h2>
+      <p>On a module’s settings page:</p>
+      <dl class="format-list guide-actions">
+        <div><dt>Primary placement</dt><dd>Where the module lives: its own menu bar item or inside the Floe menu, for modules that support both.</dd></div>
+        <div><dt>Opens as</dt><dd>Whether it opens as a popover, a floating panel near the pointer, or a regular window, where the module offers a choice.</dd></div>
+        <div><dt>Record global shortcut</dt><dd>Click the field and press a key combination. Some modules offer a suggested one; none is set until you choose it.</dd></div>
+        <div><dt>Dock</dt><dd>When Floe is in the Dock, modules that support it appear in the Dock menu and can be what a Dock click opens.</dd></div>
+      </dl>
+      <h3>Built-in shortcuts</h3>
+      <dl class="format-list guide-actions">
+        <div><dt><kbd>⌥⌘O</kbd></dt><dd>Open Files… (the picker)</dd></div>
+        <div><dt><kbd>⌥⌘,</kbd></dt><dd>Settings</dd></div>
+        <div><dt><kbd>Esc</kbd> or <kbd>⌘W</kbd></dt><dd>Close Settings without quitting</dd></div>
+        <div><dt><kbd>⌥⌘K</kbd></dt><dd>Command Palette, once you choose the suggested shortcut</dd></div>
+        <div><dt><kbd>⌃⌥J</kbd></dt><dd>Jot, once you choose the suggested shortcut</dd></div>
+        <div><dt>Control-Option-M</dt><dd>Mirror, once you choose the suggested shortcut</dd></div>
+        <div><dt>Control-Option + arrows and letters</dt><dd>Tiles layouts, after <strong>Use Suggested</strong></dd></div>
+      </dl>
+    </section>
+    <section id="per-module">
+      <h2>Make modules your own</h2>
+      <ul>
+        <li><strong>Snap:</strong> save location, file name pattern, format, timer, preview timeout, shadows, and desktop icons.</li>
+        <li><strong>Spaces:</strong> labels, fonts, borders, marker colors, emoji, one or two rows, and which displays to show.</li>
+        <li><strong>Glance:</strong> which reading appears in the menu bar, update interval, and alerts.</li>
+        <li><strong>Clock:</strong> 12- or 24-hour time, seconds, and world clocks.</li>
+        <li><strong>Tiles:</strong> your own grid layouts, gaps, and apps to ignore.</li>
+        <li><strong>Tuck:</strong> hover reveal, re-hide delay, always-hidden section, and compact spacing.</li>
+        <li><strong>Clipboard History:</strong> number of items, ignored apps, snippets, and clear on quit.</li>
+        <li><strong>Switchboard:</strong> which controls appear, plus a shortcut for each.</li>
+        <li><strong>Social Studio and Workflows:</strong> save named presets and recipes, and export them as JSON.</li>
+      </ul>
+    </section>
+    <section id="reset">
+      <h2>Pause, reset, and remove</h2>
+      <ul>
+        <li><strong>Pause all modules</strong> in the snowflake menu stops every optional module until you resume.</li>
+        <li>To start over, turn modules off or import an earlier settings backup.</li>
+        <li>To remove Floe, choose <strong>Quit Floe</strong>, then drag Floe from Applications to the Trash. Local data such as notes, clipboard history, palettes, and recordings is in <code>~/Library/Application Support/Floe</code>; delete that folder too if you want it gone.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="page frame">
+    <p class="footer-credit"><a class="brand" href="#top"><img src="../floe.svg" width="28" height="28" alt="">Floe</a> <span>made with &lt;3 in boston, ma by <a href="https://thirdpolararch.com">third polar arch</a></span></p>
+    <nav class="footer-legal" aria-label="Legal">
+      <a href="https://thirdpolararch.com/terms">Terms</a>
+      <a href="https://thirdpolararch.com/privacy">Privacy</a>
+    </nav>
+  </footer>
+</body>
+</html>

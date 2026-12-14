@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="Understand Floe’s macOS permissions, local processing, and common fixes.">
-  <title>Privacy &amp; help — Floe guide</title>
+  <meta name="description" content="Answers to common Floe questions: install, updates, the Drift Bar, outputs, permissions, and how to get support.">
+  <title>Help &amp; FAQ — Floe guide</title>
   <link rel="icon" href="../floe.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../styles.css">
 </head>
@@ -22,41 +22,65 @@
     <nav class="page frame guide-nav" aria-label="Guide">
       <a href="./">Overview</a>
       <a href="./start.html">Get started</a>
+      <a href="./modules.html">Modules</a>
+      <a href="./customize.html">Customize</a>
       <a href="./formats.html">Actions &amp; presets</a>
-      <a href="./help.html" aria-current="page">Privacy &amp; help</a>
+      <a href="./help.html" aria-current="page">Help &amp; FAQ</a>
+      <a href="./privacy.html">Privacy</a>
       <a href="./roadmap.html">Roadmap</a>
     </nav>
   </div>
 
   <main class="page frame guide" id="main">
     <p class="eyebrow"><span class="signal"></span> Field guide</p>
-    <h1>Privacy &amp; help</h1>
-    <p class="lede">Know what Floe accesses and what to check if something fails.</p>
-    <section>
-      <h2>Privacy and permissions</h2>
-      <p>Floe runs on your Mac using macOS image, PDF, audio, and video frameworks. It needs no account, external conversion service, or extra codec engine. It reads files you select or drag and writes new copies and temporary working files. Files in a synced folder may still sync through the service that manages that folder.</p>
-      <dl class="format-list guide-actions">
-        <div><dt>Files and Folders</dt><dd>macOS can prompt when Floe reads or saves in a protected location, such as Desktop, Documents, or Downloads. Allow access only for a location you want Floe to use. Review access in <strong>System Settings → Privacy &amp; Security → Files and Folders</strong>.</dd></div>
-        <div><dt>Other permissions</dt><dd>File Actions and the Drift Bar need no Accessibility, Input Monitoring, Screen Recording, camera, microphone, or Full Disk Access. Optional modules that need one ask only when you use that feature. If you decline, that feature shows how to allow it later and the rest of Floe keeps working.</dd></div>
-        <div><dt>Website waitlist</dt><dd>The <a href="../#waitlist">waitlist is open</a>. If you sign up, this site sends your email address to Third Polar Arch’s shared signup service for Floe launch updates. The waitlist is separate from the app and never receives your files.</dd></div>
-      </dl>
+    <h1>Help &amp; FAQ</h1>
+    <p class="lede">Fixes for common problems and how to reach us.</p>
+    <section id="install">
+      <h2>Install and updates</h2>
+      <h3>What do I need?</h3>
+      <p>An Apple silicon Mac (M1 or later) with macOS 14 Sonoma or later. Intel Macs aren’t supported. Check under <strong>Apple menu → About This Mac</strong>.</p>
+      <h3>How do I get Floe?</h3>
+      <p>Floe is in early access. <a href="../#waitlist">Join the waitlist</a> for launch updates. If Third Polar Arch sent you a disk image, follow <a href="./start.html#install">Get started</a>.</p>
+      <h3 id="flagged">My browser flagged the download</h3>
+      <p>Don’t open a download that a warning calls malware or damaged. Delete it, get the file again from the link you were sent, and <a href="#contact">tell us</a> which browser warned you and what it said. Current releases are disk images signed with a Developer ID and notarized by Apple.</p>
+      <h3>macOS says Floe can’t be opened or verified</h3>
+      <p>A signed, notarized release only asks you to confirm opening an app from the internet. Any stronger warning means something is wrong: don’t override it or remove quarantine. Delete the copy, get a fresh one, and contact us if it happens again.</p>
+      <h3 id="nothing-happened">I opened Floe and nothing happened</h3>
+      <p>Look for the snowflake in the menu bar; Floe has no Dock icon by default. Open Floe again from Applications to bring up Settings. If you launched it from Downloads or the disk image, quit it, move it to Applications, and open it from there. Floe can offer to move itself.</p>
+      <h3>How does Floe update?</h3>
+      <p>The direct download updates itself from signed releases. Choose <strong>Check for Updates…</strong> in the snowflake menu to check now. Keep Floe in Applications so updates can replace it.</p>
+      <h3>Is Floe on the Mac App Store?</h3>
+      <p>Not yet. We’re preparing a Mac App Store edition. Because App Store apps run in Apple’s sandbox, modules that control other apps’ windows or change system settings, such as Tiles, Spaces, Tuck, Switchboard, and Maintenance, will stay in the direct download.</p>
     </section>
-    <section>
-      <h2>Troubleshooting and FAQ</h2>
-      <h3>My browser flagged the download</h3>
-      <p>Don’t open a download that a warning calls malware or damaged. Delete it, download Floe again from <a href="https://floe-updates.thirdpolararch.workers.dev/download">the Floe download link</a>, and tell us which browser warned you. Current releases are disk images signed with a Developer ID and notarized by Apple.</p>
-      <h3>I opened Floe and nothing happened</h3>
-      <p>Look for the snowflake in the menu bar; Floe has no window until you open Settings. Open Floe again from Applications to bring up Settings. If you launched it from Downloads or the disk image, quit it, move it to Applications, and open it from there.</p>
+    <section id="using">
+      <h2>Using Floe</h2>
       <h3>Why doesn’t the Drift Bar appear?</h3>
-      <p>Check that Floe is running and <strong>Show the Floating Drift Bar</strong> is on in <strong>Settings → Modules</strong>. Start the drag before pressing Shift. If dragging from the Downloads stack in the Dock, open Downloads in Finder and start there. Try <strong>Open Files…</strong> to see whether the file is readable and has actions.</p>
+      <p>Check that Floe is running and <strong>Show the Floating Drift Bar</strong> is on. Start moving the file before you press the modifier, because Control-click opens a Finder menu instead. If you’re dragging from the Downloads stack in the Dock, open Downloads in Finder and start there. Try <strong>Open Files…</strong> to see whether the file has actions.</p>
       <h3>Why is an action missing, or why did it fail?</h3>
-      <p>Actions depend on the file’s content and tracks. Download cloud placeholders fully and check the file opens in Preview or QuickTime Player. Unlock a locked PDF in Preview and save an unlocked copy you are allowed to use. A file that opens elsewhere can still use a codec macOS cannot export; try another format.</p>
+      <p>Actions depend on the file’s content and tracks. Download cloud placeholders fully and check the file opens in Preview or QuickTime Player. Unlock a locked PDF in Preview and save an unlocked copy you’re allowed to use. A file that opens elsewhere can still use a codec macOS can’t export, so try another format.</p>
       <h3>Where is my output?</h3>
-      <p>Results wait in the Live Handoff Strip as temporary files. Drag them where you need them or choose <strong>Keep…</strong> to save a copy; Floe never overwrites a file and adds a number when a name is taken. <strong>Activity</strong> in the menu lists recent actions and can undo them. Compression can finish with no output when the original is already small enough.</p>
+      <p>Results wait in the Live Handoff Strip as temporary files. Drag them where you need them or choose <strong>Keep…</strong> to save a copy. Floe never overwrites a file; it adds a number when a name is taken. Compression can finish with no output when the original is already small enough.</p>
+      <h3>Can I undo an action?</h3>
+      <p>Yes. <strong>Activity Ledger…</strong> in the snowflake menu lists recent file changes and can undo them after checking the files haven’t changed since. <a href="./modules.html#jobs">Job Workspace</a> shows whole batches and can retry failures.</p>
       <h3>Does Floe remove private metadata?</h3>
-      <p>Not by default. Image exports can keep EXIF and GPS data. Check a copy with a dedicated tool before sharing it if that matters.</p>
-      <h3>Can another app trigger Floe automatically?</h3>
-      <p>Not yet. Today you drag local files from Finder or another app, or choose them in the picker. There is no Shortcuts action, plug-in system, or automation API in this version.</p>
+      <p>Not by default; image conversions can keep EXIF and GPS data. Use <strong>Strip Image Metadata</strong> or <strong>Clean for Sharing</strong> under Prepare, and check the result before sharing.</p>
+      <h3>Can other apps or scripts use Floe?</h3>
+      <p>Yes, if you turn them on. <a href="./modules.html#workflows">Workflows</a> can watch folders you choose, the <a href="./modules.html#mcp">MCP Server</a> lets a trusted local client run actions, and Spaces accepts optional automation links. All of them start off.</p>
+    </section>
+    <section id="modules-help">
+      <h2>Modules and permissions</h2>
+      <h3>Why are most modules off?</h3>
+      <p>So Floe does only what you ask. Turn modules on in <strong>Settings → Modules</strong>; see <a href="./modules.html">Modules</a>.</p>
+      <h3>I declined a permission. How do I allow it later?</h3>
+      <p>Open <strong>System Settings → Privacy &amp; Security</strong>, choose the permission (for example Screen Recording, Accessibility, or Camera), and turn on Floe. Then try the feature again; some permissions need you to reopen Floe. The rest of Floe works without it.</p>
+      <h3>Tiles doesn’t move windows</h3>
+      <p>Tiles needs Accessibility. Allow Floe under <strong>Privacy &amp; Security → Accessibility</strong>. Some apps’ windows can’t be resized below a minimum size, and full-screen windows can’t be tiled.</p>
+      <h3>Floe uses too much space in my menu bar</h3>
+      <p>Put modules in the Floe menu instead of their own items under <strong>Primary placement</strong>, or turn on <a href="./modules.html#tuck">Tuck</a> to hide items you rarely use.</p>
+    </section>
+    <section id="contact">
+      <h2>Contact and support</h2>
+      <p>Email <a href="mailto:hello@thirdpolararch.com">hello@thirdpolararch.com</a>. Include your macOS version, your Floe version (in the snowflake menu or Settings), what you did, and what you expected. For a crash or error, a support ZIP from <a href="./modules.html#maintenance">Maintenance</a> helps; review it before you send it. Never send passwords or private files.</p>
     </section>
   </main>
 

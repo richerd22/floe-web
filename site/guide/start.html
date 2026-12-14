@@ -22,8 +22,11 @@
     <nav class="page frame guide-nav" aria-label="Guide">
       <a href="./">Overview</a>
       <a href="./start.html" aria-current="page">Get started</a>
+      <a href="./modules.html">Modules</a>
+      <a href="./customize.html">Customize</a>
       <a href="./formats.html">Actions &amp; presets</a>
-      <a href="./help.html">Privacy &amp; help</a>
+      <a href="./help.html">Help &amp; FAQ</a>
+      <a href="./privacy.html">Privacy</a>
       <a href="./roadmap.html">Roadmap</a>
     </nav>
   </div>
@@ -33,16 +36,16 @@
     <h1>Get started</h1>
     <p class="lede">Install Floe and run your first action.</p>
     <section>
-      <h2>Install Floe</h2>
-      <p>You need an Apple silicon Mac (M1 or later) with macOS 14 or later. <a href="https://floe-updates.thirdpolararch.workers.dev/download">Download the latest Floe disk image</a>; it’s free. For launch news, <a href="../#waitlist">join the waitlist</a>.</p>
+      <h2 id="install">Install Floe</h2>
+      <p>You need an Apple silicon Mac (M1 or later) with macOS 14 or later. Floe is in early access: <a href="../#waitlist">join the waitlist</a> for launch updates. If you were sent a Floe disk image, install it like this:</p>
       <ol>
         <li>Open the Floe disk image (<strong>.dmg</strong>) you downloaded. A window shows Floe next to your Applications folder.</li>
         <li>Drag <strong>Floe</strong> onto <strong>Applications</strong>, then eject the disk image.</li>
-        <li>Open Floe from Applications or Spotlight. Don’t run it from Downloads or from the disk image; updates need it in Applications.</li>
+        <li>Open Floe from Applications or Spotlight. Don’t run it from Downloads or from the disk image; updates need it in Applications. If you do, Floe offers to move itself there.</li>
       </ol>
       <p>Older test builds came as a ZIP. Unzip it, drag <strong>Floe.app</strong> into Applications, and open it from there.</p>
       <h3>If your browser or macOS warns you</h3>
-      <p>Floe release builds are signed with a Developer ID and notarized by Apple, so the first launch should only ask you to confirm that you want to open an app downloaded from the internet. Some browsers warn about any new app download. If a warning names malware or says the app is damaged, don’t open it: delete it and download Floe again from <a href="https://floe-updates.thirdpolararch.workers.dev/download">the Floe download link</a>.</p>
+      <p>Floe release builds are signed with a Developer ID and notarized by Apple, so the first launch should only ask you to confirm that you want to open an app downloaded from the internet. Some browsers warn about any new app download. If a warning names malware or says the app is damaged, don’t open it: delete it, get the file again from the link you were sent, and <a href="./help.html#contact">tell us</a>.</p>
       <p>Only for a test build you know is unnotarized and trust: on macOS 15 and later, attempt to open Floe once and dismiss the warning, then choose <strong>System Settings → Privacy &amp; Security → Open Anyway</strong> and confirm. This approves that app only. If your Mac is managed, ask your administrator rather than bypassing its policy.</p>
     </section>
     <section>
@@ -54,7 +57,7 @@
       <h2>Try the Drift Bar</h2>
       <ol>
         <li>In Finder, start dragging a PNG. Other apps work too if they supply local files.</li>
-        <li>After the drag starts, press <kbd>Shift</kbd>. The Floating Drift Bar appears near the pointer; you can let go of Shift once it opens.</li>
+        <li>After the drag starts, press <kbd>Shift</kbd> (<kbd>Command</kbd> or <kbd>Control</kbd> also work). The Floating Drift Bar appears near the pointer; you can let go of the key once it opens.</li>
         <li>Drop on the <strong>JPEG</strong> chip, or pick it with the arrow keys and drop on the bar. Press <kbd>Esc</kbd> to dismiss the bar, or drop outside it to leave the drop to the app underneath.</li>
         <li>The result appears in the Live Handoff Strip. Drag it into another app, or choose <strong>Keep…</strong> to save a permanent copy.</li>
       </ol>
@@ -68,6 +71,7 @@
     <section>
       <h2>Make it yours</h2>
       <p><strong>Settings → Modules</strong> lists everything Floe can do. File Actions and the Drift Bar are always available; turn off <strong>Show the Floating Drift Bar</strong> if you only want the picker. Optional modules start off and only ask for a macOS permission when you use a feature that needs it. <strong>Pause all modules</strong> in the menu stops optional modules without forgetting your choices.</p>
+      <p>See <a href="./modules.html">Modules</a> for what each one does and <a href="./customize.html">Customize</a> for the Dock, shortcuts, placement, and backups.</p>
     </section>
   </main>
 
