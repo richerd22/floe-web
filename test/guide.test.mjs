@@ -55,11 +55,17 @@ test("public copy describes the Drift Bar, not the retired wheel", () => {
   assert.match(read("guide/start.html"), /Drag <strong>Floe<\/strong> onto <strong>Applications<\/strong>/);
 });
 
-test("the site stays waitlist-first and links no download", () => {
+test("every page offers the direct download, and email signup is optional", () => {
+  const download = "https://floe-updates.thirdpolararch.workers.dev/download";
   for (const file of docs) {
-    assert.doesNotMatch(read(file), /\/download\b|\.dmg"/, file);
-    assert.match(read(file), /#waitlist"/, file);
+    const html = read(file);
+    assert.ok(html.includes(`href="${download}"`), file);
+    for (const [, href] of html.matchAll(/href="([^"]*(?:\/download|\.dmg)[^"]*)"/g)) assert.equal(href, download, file);
   }
+  const landing = read("index.html");
+  const form = landing.slice(landing.indexOf("<form"), landing.indexOf("</form>"));
+  assert.ok(!form.includes(download), "download must not sit behind the email form");
+  assert.match(landing, /id="updates"[\s\S]*\(optional\)/);
 });
 
 test("App Store listing pages exist: privacy policy and support contact", () => {

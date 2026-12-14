@@ -11,26 +11,26 @@ export function setupWaitlist(root, config, send = fetch) {
   if (config.enabled === false) return;
 
   if (config.email) {
-    fallback.href = `mailto:${config.email}?subject=Floe%20waitlist&body=Please%20add%20me%20to%20the%20Floe%20waitlist.`;
+    fallback.href = `mailto:${config.email}?subject=Floe%20updates&body=Please%20send%20me%20Floe%20release%20updates.`;
   }
 
   if (!config.endpoint) {
     if (config.email) {
       fallback.hidden = false;
-      note.textContent = "This opens your email app. Send the draft to request a spot.";
+      note.textContent = "This opens your email app. Send the draft to sign up.";
     }
     return;
   }
 
   form.hidden = false;
-  note.textContent = "We’ll use your email to send Floe launch updates.";
+  note.textContent = "Optional: the download doesn’t need it. We’ll only email you about Floe releases.";
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
     if (button.disabled || !form.reportValidity()) return;
 
     button.disabled = true;
-    status.textContent = "Joining…";
+    status.textContent = "Signing up…";
     try {
       const response = await send(config.endpoint, {
         method: "POST",
@@ -42,10 +42,10 @@ export function setupWaitlist(root, config, send = fetch) {
         }),
         signal: AbortSignal.timeout(15000),
       });
-      if (!response.ok) throw new Error("Waitlist signup failed");
+      if (!response.ok) throw new Error("Signup failed");
       form.reset();
       fallback.hidden = true;
-      status.textContent = "You’re on the waitlist. Thanks!";
+      status.textContent = "You’re signed up for Floe release updates. Thanks!";
     } catch {
       status.textContent = "We couldn’t add your email. Please try again.";
       if (config.email) fallback.hidden = false;

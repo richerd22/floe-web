@@ -57,7 +57,7 @@ test("a configured address enables the email fallback when there is no endpoint"
   const { form, fallback, note } = preview({ email: address });
   assert.equal(form.hidden, true);
   assert.equal(fallback.hidden, false);
-  assert.equal(fallback.href, "mailto:waitlist@example.org?subject=Floe%20waitlist&body=Please%20add%20me%20to%20the%20Floe%20waitlist.");
+  assert.equal(fallback.href, "mailto:waitlist@example.org?subject=Floe%20updates&body=Please%20send%20me%20Floe%20release%20updates.");
   assert.match(note.textContent, /Send the draft/);
 });
 
@@ -72,7 +72,7 @@ test("a valid signup posts the email once and confirms success", async () => {
   assert.equal(form.hidden, false);
   const pending = submit();
   assert.equal(button.disabled, true);
-  assert.equal(status.textContent, "Joining…");
+  assert.equal(status.textContent, "Signing up…");
   await submit();
   await pending;
   assert.equal(count, 1);
@@ -83,7 +83,7 @@ test("a valid signup posts the email once and confirms success", async () => {
   assert.equal(request[1].body.get("website"), "");
   assert.equal(email.value, "");
   assert.equal(button.disabled, false);
-  assert.match(status.textContent, /You’re on the waitlist/);
+  assert.match(status.textContent, /You’re signed up for Floe release updates/);
 });
 
 test("invalid email does not start a request", async () => {

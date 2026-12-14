@@ -14,7 +14,7 @@ Read the [Floe guide](https://floe.cold.fyi/guide/) or edit the pages in [`site/
 | `privacy.html` | The app's privacy policy |
 | `roadmap.html` | Available today, in progress, later |
 
-Third Polar Arch’s [Terms](https://thirdpolararch.com/terms) and [Privacy Policy](https://thirdpolararch.com/privacy) apply to Floe, the app, this site and the waitlist; Floe pages only add specifics and must not contradict them. The site stays waitlist-first: it links no download (a test enforces this). For the Mac App Store listing, use `https://floe.cold.fyi/guide/privacy.html` as the privacy policy URL and `https://floe.cold.fyi/guide/help.html#contact` as the support URL. Keep module pages in step with the app's handbook when a module ships or changes, and describe only shipped features outside the roadmap.
+Third Polar Arch’s [Terms](https://thirdpolararch.com/terms) and [Privacy Policy](https://thirdpolararch.com/privacy) apply to Floe, the app, this site and release-update signups; Floe pages only add specifics and must not contradict them. The site stays waitlist-first: it links no download (a test enforces this). For the Mac App Store listing, use `https://floe.cold.fyi/guide/privacy.html` as the privacy policy URL and `https://floe.cold.fyi/guide/help.html#contact` as the support URL. Keep module pages in step with the app's handbook when a module ships or changes, and describe only shipped features outside the roadmap.
 
 ## Preview
 
@@ -24,19 +24,21 @@ From the repository root, run:
 python3 -m http.server 8000 --directory site
 ```
 
-Open <http://localhost:8000>. To run the waitlist tests, use Node.js 22 or later:
+Open <http://localhost:8000>. To run the tests, use Node.js 22 or later:
 
 ```sh
 node --test
 ```
 
-## Waitlist
+## Download and release-update emails
+
+Every page links the direct download, `https://floe-updates.thirdpolararch.workers.dev/download` (a signed, notarized DMG served by the update Worker). The email box beside it is optional and never gates the download; a test enforces both.
 
 Edit [`site/waitlist-config.js`](site/waitlist-config.js):
 
-- **`enabled`**: Set to `false` to pause the waitlist without removing its service configuration.
+- **`enabled`**: Set to `false` to pause email signups without removing its service configuration.
 - **`endpoint`** and **`project`**: Floe uses `https://signups.thirdpolararch.workers.dev/v1/signup` with project `floe`. The site sends a URL-encoded `POST` with `project`, `email`, and the `website` honeypot and requests a JSON response. For local testing, set the endpoint to your local Worker and allow `http://localhost:8000` in its Floe project config.
-- **`email`**: A public, monitored email address that can receive waitlist requests. With no endpoint, the signup opens a draft in the visitor’s email app; it does not register them until they send the email and you add them. If both are set, the address also appears as a fallback after a submission error.
+- **`email`**: A public, monitored email address that can receive signup requests. With no endpoint, the signup opens a draft in the visitor’s email app; it does not register them until they send the email and you add them. If both are set, the address also appears as a fallback after a submission error.
 
 With signups disabled, the site shows that they are unavailable and does not collect emails. Everything under `site/` is public; never put a secret or private API token in this configuration.
 

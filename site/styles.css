@@ -230,6 +230,7 @@ dt { display: flex; gap: .65rem; align-items: baseline; font-weight: 700; }
 }
 .waitlist-panel .eyebrow { color: var(--ice); }
 .waitlist-panel p { color: var(--pale); }
+.waitlist-panel p:has(> .button) { margin-top: 1.5rem; }
 .signup label { display: block; margin-bottom: .45rem; font-weight: 650; }
 .form-row { display: flex; flex-wrap: wrap; gap: .55rem; align-items: stretch; }
 .form-row input {
@@ -243,9 +244,9 @@ dt { display: flex; gap: .65rem; align-items: baseline; font-weight: 700; }
   font: inherit;
 }
 .form-row input::placeholder { color: #486258; }
-.form-row input:focus-visible, .signup .button:focus-visible { outline-color: var(--ice); }
-.signup .button { background: var(--ice); color: #132d27; }
-.signup .button:hover { background: #dbffe9; }
+.form-row input:focus-visible, .waitlist-panel .button:focus-visible { outline-color: var(--ice); }
+.waitlist-panel .button { background: var(--ice); color: #132d27; }
+.waitlist-panel .button:hover { background: #dbffe9; }
 .signup .button:disabled { cursor: wait; opacity: .7; }
 .form-note { font-size: .875rem; }
 .form-note:not(:empty) + .form-note:not(:empty), form:not([hidden]) ~ .form-note:not(:empty),
