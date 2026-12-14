@@ -14,7 +14,7 @@ Read the [Floe guide](https://floe.cold.fyi/guide/) or edit the pages in [`site/
 | `privacy.html` | The app's privacy policy |
 | `roadmap.html` | Available today, in progress, later |
 
-The site stays waitlist-first: it links no download (a test enforces this). For the Mac App Store listing, use `https://floe.cold.fyi/guide/privacy.html` as the privacy policy URL and `https://floe.cold.fyi/guide/help.html#contact` as the support URL. Keep module pages in step with the app's handbook when a module ships or changes, and describe only shipped features outside the roadmap.
+Third Polar Arch’s [Terms](https://thirdpolararch.com/terms) and [Privacy Policy](https://thirdpolararch.com/privacy) apply to Floe, the app, this site and the waitlist; Floe pages only add specifics and must not contradict them. The site stays waitlist-first: it links no download (a test enforces this). For the Mac App Store listing, use `https://floe.cold.fyi/guide/privacy.html` as the privacy policy URL and `https://floe.cold.fyi/guide/help.html#contact` as the support URL. Keep module pages in step with the app's handbook when a module ships or changes, and describe only shipped features outside the roadmap.
 
 ## Preview
 

@@ -65,6 +65,9 @@ test("the site stays waitlist-first and links no download", () => {
 test("App Store listing pages exist: privacy policy and support contact", () => {
   assert.match(read("guide/privacy.html"), /doesn’t collect your data/);
   assert.match(read("guide/privacy.html"), /mailto:hello@thirdpolararch\.com/);
+  for (const file of ["guide/privacy.html", "guide/help.html", "index.html"]) {
+    assert.match(read(file), /thirdpolararch\.com\/terms">Terms of Service[\s\S]*thirdpolararch\.com\/privacy">Privacy Policy/, file);
+  }
   assert.match(read("guide/help.html"), /id="contact"[\s\S]*mailto:hello@thirdpolararch\.com/);
 });
 
