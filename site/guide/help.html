@@ -40,17 +40,21 @@
       <h3>What do I need?</h3>
       <p>An Apple silicon Mac (M1 or later) with macOS 14 Sonoma or later. Intel Macs aren’t supported. Check under <strong>Apple menu → About This Mac</strong>.</p>
       <h3>How do I get Floe?</h3>
-      <p>Floe is in early access. <a href="../#waitlist">Join the waitlist</a> for launch updates. If Third Polar Arch sent you a disk image, follow <a href="./start.html#install">Get started</a>.</p>
-      <h3 id="flagged">My browser flagged the download</h3>
+      <p>Floe is in early access. <a href="../#waitlist">Join the waitlist</a> for launch updates. Floe will come in two editions: the <strong>direct download</strong>, a disk image from Third Polar Arch with every module, and a <strong>Mac App Store edition</strong> that is still in preparation. The answers below say which edition they apply to.</p>
+      <h3 id="direct">Direct download: installing the disk image</h3>
+      <p>If Third Polar Arch sent you a disk image, open it and drag Floe into Applications, then open Floe from Applications. <a href="./start.html#install">Get started</a> walks through it step by step.</p>
+      <h3 id="flagged">Direct download: my browser flagged the download</h3>
       <p>Don’t open a download that a warning calls malware or damaged. Delete it, get the file again from the link you were sent, and <a href="#contact">tell us</a> which browser warned you and what it said. Current releases are disk images signed with a Developer ID and notarized by Apple.</p>
-      <h3>macOS says Floe can’t be opened or verified</h3>
+      <h3>Direct download: macOS says Floe can’t be opened or verified</h3>
       <p>A signed, notarized release only asks you to confirm opening an app from the internet. Any stronger warning means something is wrong: don’t override it or remove quarantine. Delete the copy, get a fresh one, and contact us if it happens again.</p>
       <h3 id="nothing-happened">I opened Floe and nothing happened</h3>
-      <p>Look for the snowflake in the menu bar; Floe has no Dock icon by default. Open Floe again from Applications to bring up Settings. If you launched it from Downloads or the disk image, quit it, move it to Applications, and open it from there. Floe can offer to move itself.</p>
-      <h3>How does Floe update?</h3>
+      <p>Look for the snowflake in the menu bar; Floe has no Dock icon by default. Open Floe again from Applications to bring up Settings. With the direct download, if you launched it from Downloads or the disk image, quit it, move it to Applications, and open it from there. Floe can offer to move itself.</p>
+      <h3 id="updates">Direct download: how does Floe update?</h3>
       <p>The direct download updates itself from signed releases. Choose <strong>Check for Updates…</strong> in the snowflake menu to check now. Keep Floe in Applications so updates can replace it.</p>
-      <h3>Is Floe on the Mac App Store?</h3>
-      <p>Not yet. We’re preparing a Mac App Store edition. Because App Store apps run in Apple’s sandbox, modules that control other apps’ windows or change system settings, such as Tiles, Spaces, Tuck, Switchboard, and Maintenance, will stay in the direct download.</p>
+      <h3 id="app-store">Mac App Store edition: installing and updating</h3>
+      <p>The Mac App Store edition isn’t available yet. When it is, you’ll install it from the App Store with no disk image to open or app to move, and it will update through the App Store like any other App Store app, so it has no <strong>Check for Updates…</strong> item. Because App Store apps run in Apple’s sandbox, modules that control other apps’ windows or change system settings, such as Tiles, Spaces, Tuck, Switchboard, and Maintenance, will stay in the direct download.</p>
+      <h3 id="data">Where does Floe keep my data, and how do I remove it?</h3>
+      <p>Notes, clipboard history, palettes, shelf items, job history, and recordings stay on your Mac. The direct download keeps them in <code>~/Library/Application Support/Floe</code>. The Mac App Store edition keeps them in its sandbox container, <code>~/Library/Containers/fyi.cold.floe/Data/Library/Application Support/Floe</code>. To remove Floe, quit it, then drag it from Applications to the Trash (or delete the App Store edition from Launchpad), and delete that folder too if you want your data gone.</p>
     </section>
     <section id="using">
       <h2>Using Floe</h2>

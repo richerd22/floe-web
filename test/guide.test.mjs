@@ -79,3 +79,14 @@ test("the modules guide covers every shipped module", () => {
     assert.ok(modules.includes(`<h3 id="${id}">`), id);
   }
 });
+
+test("Help separates the App Store edition from the direct download", () => {
+  const help = read("guide/help.html");
+  assert.match(help, /id="app-store"[\s\S]*update through the App Store/);
+  assert.match(help, /id="updates">Direct download/);
+  for (const file of docs) {
+    for (const m of read(file).matchAll(/[^.]*~\/Library\/Application Support\/Floe[^.]*/g)) {
+      assert.match(m[0], /direct download/, `${file}: ${m[0]}`);
+    }
+  }
+});
