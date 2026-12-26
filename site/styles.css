@@ -310,3 +310,5 @@ footer .brand { color: var(--ink); font-size: 1.15rem; }
 }
 
 .band .format-list { margin-top: 1.75rem; }
+
+.guide code { overflow-wrap: anywhere; }

@@ -52,7 +52,7 @@
       <h3 id="updates">Direct download: how does Floe update?</h3>
       <p>The direct download updates itself from signed releases. Choose <strong>Check for Updates…</strong> in the snowflake menu to check now. Keep Floe in Applications so updates can replace it.</p>
       <h3 id="app-store">Mac App Store edition: installing and updating</h3>
-      <p>The Mac App Store edition isn’t available yet. When it is, you’ll install it from the App Store with no disk image to open or app to move, and it will update through the App Store like any other App Store app, so it has no <strong>Check for Updates…</strong> item. Because App Store apps run in Apple’s sandbox, modules that control other apps’ windows or change system settings, such as Tiles, Spaces, Tuck, Switchboard, and Maintenance, will stay in the direct download.</p>
+      <p>The Mac App Store edition isn’t available yet. When it is, you’ll install it from the App Store with no disk image to open or app to move, and it will update through the App Store like any other App Store app, so it has no <strong>Check for Updates…</strong> item. Because App Store apps run in Apple’s sandbox, modules that control other apps’ windows or change system settings, such as Tiles, Spaces, Tuck, Switchboard, and Maintenance, will stay in the direct download. Each newer module says which edition it is in on the <a href="./modules.html">Modules</a> page.</p>
       <h3 id="data">Where does Floe keep my data, and how do I remove it?</h3>
       <p>Notes, clipboard history, palettes, shelf items, job history, and recordings stay on your Mac. The direct download keeps them in <code>~/Library/Application Support/Floe</code>. The Mac App Store edition keeps them in its sandbox container, <code>~/Library/Containers/fyi.cold.floe/Data/Library/Application Support/Floe</code>. To remove Floe, quit it, then drag it from Applications to the Trash (or delete the App Store edition from Launchpad), and delete that folder too if you want your data gone.</p>
     </section>
@@ -77,6 +77,10 @@
       <p>So Floe does only what you ask. Turn modules on in <strong>Settings → Modules</strong>; see <a href="./modules.html">Modules</a>.</p>
       <h3>I declined a permission. How do I allow it later?</h3>
       <p>Open <strong>System Settings → Privacy &amp; Security</strong>, choose the permission (for example Screen Recording, Accessibility, or Camera), and turn on Floe. Then try the feature again; some permissions need you to reopen Floe. The rest of Floe works without it.</p>
+      <h3>My captions are wrong or missing</h3>
+      <p>Allow Floe under <strong>Privacy &amp; Security → Speech Recognition</strong> and choose the spoken language in <a href="./modules.html#sound">Captions &amp; Sound</a>. Noise and several voices at once lower accuracy; try <strong>Clean Up Audio</strong> first. You can also fix the <code>.srt</code> file in a text editor and burn in your version.</p>
+      <h3>Why does Floe mention a module I haven’t turned on?</h3>
+      <p>When you open files that an untried module can help with, one small line at the bottom of the action list says so. It never shows while you drag, and it stops once you turn that module on or off. Turn it off for good in <strong>Settings → Drift Bar</strong>.</p>
       <h3>Tiles doesn’t move windows</h3>
       <p>Tiles needs Accessibility. Allow Floe under <strong>Privacy &amp; Security → Accessibility</strong>. Some apps’ windows can’t be resized below a minimum size, and full-screen windows can’t be tiled.</p>
       <h3>Floe uses too much space in my menu bar</h3>

@@ -67,7 +67,7 @@
       </ul>
       <p><strong>Permissions:</strong> macOS may ask before Floe reads a protected folder you choose.</p>
       <h3 id="archives">Archive Tools</h3>
-      <p>Inspect and extract ZIP, TAR, TAR.GZ, GZIP, and RAR files without changing the original.</p>
+      <p>Inspect and extract ZIP, TAR, TAR.GZ, GZIP, and RAR files without changing the original. Create archives, split and join large files, and check checksums.</p>
       <ul>
         <li><strong>Inspect</strong> verifies and lists the contents; <strong>Extract</strong> writes to a new folder next to the archive.</li>
         <li>While it is on, the Drift Bar also offers <strong>Inspect Archive</strong> and <strong>Extract Archive</strong> under Prepare.</li>
@@ -81,12 +81,57 @@
       </ul>
       <p><strong>Permissions:</strong> none. It only reads system capabilities.</p>
       <h3 id="external-tools">External Tools</h3>
-      <p>Add conversions from ffmpeg or pandoc if you have installed them yourself. Floe doesn’t bundle or download either tool.</p>
+      <p>Use ffmpeg, pandoc, or yt-dlp if you have installed them yourself. Floe doesn’t bundle or download any of them.</p>
       <ul>
-        <li>Use <strong>Get ffmpeg</strong> or <strong>Get pandoc</strong> to open the official instructions, then <strong>Rescan</strong>, or <strong>Choose…</strong> a program you trust.</li>
+        <li>Use the <strong>Get</strong> button for a tool to open the official instructions, then <strong>Rescan</strong>, or <strong>Choose…</strong> a program you trust.</li>
         <li>ffmpeg adds WebM, H.264 MP4, and MP3 actions, depending on its encoders. pandoc adds Word and HTML output from Markdown, text, HTML, or Word files.</li>
+        <li>With yt-dlp, paste a link to save its video or sound to Downloads. Only save videos you own or have permission to keep.</li>
       </ul>
       <p><strong>Permissions:</strong> none.</p>
+      <h3 id="pdf-studio">Document &amp; PDF Studio</h3>
+      <p>Arrange, fill, sign, redact, and convert PDFs and documents.</p>
+      <ul>
+        <li>Combine PDFs, then move, rotate, crop, duplicate, delete, or extract pages. Fill in forms, and add stamps, watermarks, or a visual signature.</li>
+        <li>Mark areas with <strong>Redact</strong>, or use <strong>Find</strong> and then <strong>Redact Matches</strong> to mark a word everywhere. Matching only sees selectable text, so check pictures of text yourself. A redacted copy is made of images and can’t be searched.</li>
+        <li><strong>OCR…</strong> recognizes text in scans. <strong>Convert &amp; Create…</strong> converts common document types and fills an invoice template. In the direct download it also saves a web page as a PDF. Complex layouts can change.</li>
+        <li>Every export is a new copy.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none. In both editions.</p>
+      <h3 id="sound">Captions &amp; Sound</h3>
+      <p>Work with the speech and sound in your videos and recordings.</p>
+      <ul>
+        <li><strong>Make Captions (SRT)</strong> and <strong>Transcribe to Text</strong> write a file. <strong>Add Captions to Video</strong> puts the words on the picture.</li>
+        <li>Have your own captions? Open the video and its <code>.srt</code> or <code>.vtt</code> file together and choose <strong>Burn In These Captions</strong>.</li>
+        <li><strong>Clean Up Audio</strong> lowers steady noise such as fans and hum, <strong>Level Volume</strong> evens out loudness, and <strong>Cut Long Pauses</strong> shortens silences.</li>
+        <li>Open a video and a song together for <strong>Replace Video Sound</strong> or <strong>Add Background Music</strong>. <strong>iPhone Ringtone</strong> saves the first 30 seconds of a song.</li>
+        <li>Speech recognition makes mistakes, so read captions before you publish them.</li>
+      </ul>
+      <p><strong>Permissions:</strong> Speech Recognition the first time you make captions or a transcript. Recognition runs on your Mac. Everything else needs none. In both editions.</p>
+      <h3 id="image-tools">Scan &amp; Image Tools</h3>
+      <p>Turn photos of paper into documents, and tidy up pictures.</p>
+      <ul>
+        <li><strong>Scan to PDF</strong> finds each page, straightens it, removes shadows, and saves one searchable PDF. Pages follow file names.</li>
+        <li><strong>Extract Text</strong> reads a picture or PDF into a text file. <strong>Searchable PDF</strong> makes an image-based copy with selectable text, without forms or links.</li>
+        <li>Rotate, <strong>Auto Enhance</strong>, or <strong>Add Backdrop</strong> to set a screenshot on a soft gradient.</li>
+        <li><strong>Stack Images</strong> and <strong>Images Side by Side</strong> join pictures. <strong>Markdown to PDF</strong> keeps headings, lists, quotes, and code formatted.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none. In both editions.</p>
+      <h3 id="media-studio">Media Studio</h3>
+      <p>Make quick video edits without a timeline app.</p>
+      <ul>
+        <li>Trim, split, join, crop, rotate, resize, change speed, mute, or save a frame.</li>
+        <li>Edits save as a new file beside the original. While it is on, quick edits such as <strong>9:16</strong> and <strong>Join Clips</strong> also appear in the Drift Bar.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none. Direct download only.</p>
+      <h3 id="file-workshop">File Workshop</h3>
+      <p>Rename, tag, and organize batches of files, with a preview first.</p>
+      <ul>
+        <li>Build rename rules and check every new name before you apply them.</li>
+        <li>Add or remove Finder tags, or sort files into folders by kind, date, or source website.</li>
+        <li><strong>Inventory</strong> shows what is filling a folder. <strong>Duplicates</strong> moves extra copies to the Trash.</li>
+        <li>Reverse a batch from the Activity Ledger while the files are unchanged.</li>
+      </ul>
+      <p><strong>Permissions:</strong> macOS may ask before Floe reads a protected folder. Direct download only.</p>
       <h3 id="shelf">Shelf</h3>
       <p>Stage files, links, and notes for their next stop.</p>
       <ul>
@@ -98,7 +143,7 @@
       <p><strong>Permissions:</strong> macOS may ask before Shelf reads Downloads or your screenshot folder.</p>
     </section>
     <section id="capture">
-      <h2>Screen and camera</h2>
+      <h2>Capture and recording</h2>
       <h3 id="snap">Snap</h3>
       <p>Capture an area, window, or display, then mark it up, clean it, and share it.</p>
       <ul>
@@ -124,6 +169,38 @@
         <li><strong>Check before calls</strong> offers a peek when a supported call app starts using the microphone. Close Mirror before sharing your screen in another app.</li>
       </ul>
       <p><strong>Permissions:</strong> Camera when you first open Mirror, Microphone only for the level meter. No audio or video is saved unless you save a still.</p>
+      <h3 id="screen-recorder">Screen Recorder</h3>
+      <p>Record a window, an app, or a whole display.</p>
+      <ul>
+        <li>Choose <strong>Choose What to Record…</strong> and pick from the macOS picker. A red stop button in the menu bar shows the time.</li>
+        <li>Sound from the Mac is on by default. On macOS 15 or later you can add your microphone.</li>
+        <li>Movies are saved in <strong>Movies → Floe</strong>. Tell people before you record them.</li>
+      </ul>
+      <p><strong>Permissions:</strong> you choose what to share in the macOS picker each time. Microphone only if you turn it on. Direct download only.</p>
+      <h3 id="voice-notes">Voice Notes</h3>
+      <p>Record a thought and find it later.</p>
+      <ul>
+        <li>Record from the menu, a menu bar item, or a shortcut, including hold to record. Pause, add markers, and stop to save.</li>
+        <li>Search, star, tag, and trim notes. Trimming never changes the original.</li>
+        <li>Transcribe on your Mac, then export audio, text, Markdown, or SRT.</li>
+      </ul>
+      <p><strong>Permissions:</strong> Microphone when you first record, Speech Recognition when you first transcribe. Direct download only.</p>
+      <h3 id="call-recorder">Call Recorder</h3>
+      <p>Record both sides of a call, with consent, and keep it on your Mac.</p>
+      <ul>
+        <li>Record the microphone, one app and the microphone, or all system audio and the microphone. <strong>Review Consent</strong> explains what will be captured.</li>
+        <li>Tell everyone and get any consent the law requires before you record.</li>
+        <li>Add markers and notes while recording. Search the library, play back, transcribe on your Mac, and export each side or the mix.</li>
+      </ul>
+      <p><strong>Permissions:</strong> Microphone and System Audio Recording (Screen Recording on macOS 14.0–14.3) when you first record, Speech Recognition when you first transcribe. Direct download only.</p>
+      <h3 id="qr-studio">QR Studio</h3>
+      <p>Make styled QR codes and read existing ones.</p>
+      <ul>
+        <li>Create codes for links, text, Wi-Fi, contacts, events, and more. Save as PNG, JPEG, SVG, or PDF.</li>
+        <li>Scan an image, the clipboard, or part of the screen. Links open only if you confirm.</li>
+        <li>Make up to 100 codes at once from a list of website links.</li>
+      </ul>
+      <p><strong>Permissions:</strong> Screen Recording only to scan part of the screen. Direct download only.</p>
       <h3 id="capture-core">Capture Core</h3>
       <p>Test Floe’s local recording engine: microphone, Mac or app audio, and on-device transcription. It is meant for testing and has no menu bar item.</p>
       <ul>
@@ -199,12 +276,38 @@
         <li>Choose Plain Text or Markdown, and use <strong>Export…</strong> to save a note as a file.</li>
       </ul>
       <p><strong>Permissions:</strong> none.</p>
+      <h3 id="text-desk">Text Desk</h3>
+      <p>Count, clean, compare, and listen to text.</p>
+      <ul>
+        <li>Check length and reading time, change case, tidy lines, compare drafts, preview Markdown, and convert tables.</li>
+        <li><strong>Speech</strong> reads a draft aloud and can export the audio.</li>
+        <li>Translation needs macOS 15. Summarize, rewrite, and PDF questions need macOS 26 with Apple Intelligence. Both run on your Mac, and answers can be wrong.</li>
+        <li>Drafts are never saved to disk.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none. Direct download only.</p>
+      <h3 id="creative-desk">Creative Desk</h3>
+      <p>Small tools for marketing, writing, and design.</p>
+      <ul>
+        <li>Build UTM links, meta tags, and social previews; check headlines and keyword density.</li>
+        <li>Convert colors, check contrast, and make gradients, shadows, and email signatures.</li>
+        <li>Keep a simple content calendar on your Mac.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none. It works offline. In both editions.</p>
+      <h3 id="calculators">Business and Everyday Calculators</h3>
+      <p>Two modules of calculators that update as you type.</p>
+      <ul>
+        <li><strong>Business:</strong> ROI, margin, loans, ad metrics, A/B tests, pay, invoices, and tips.</li>
+        <li><strong>Everyday:</strong> percentages, units, dates, time zones, health, fuel, and running costs.</li>
+        <li>Results are estimates, not financial, tax, or medical advice. Inputs are forgotten when you quit unless you choose to keep them.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none. In both editions.</p>
     </section>
     <section id="system">
       <h2>System tools</h2>
       <h3 id="switchboard">Switchboard</h3>
-      <p>Quick controls for Keep Awake, Dark Mode, hidden files, desktop icons, microphone mute, Focus, Eject All Disks, Empty Trash, Lock Screen, and Keyboard Cleaning.</p>
+      <p>Quick controls for Presentation Mode, Keep Awake, hiding the Dock, Dark Mode, hidden files, desktop icons, microphone mute, Focus, Eject All Disks, Empty Trash, Lock Screen, and Keyboard Cleaning.</p>
       <ul>
+        <li><strong>Presentation Mode</strong> hides desktop icons and the Dock and keeps the display on. Turning it off puts back only what it changed.</li>
         <li>Choose which controls appear and give any of them a shortcut.</li>
         <li>Destructive actions always ask first. Floe restores what it changed when you turn Switchboard off or quit.</li>
       </ul>
@@ -216,16 +319,38 @@
         <li>Copy or save a plain-text report. It can include network addresses and your Wi-Fi name, so review it before sharing.</li>
       </ul>
       <p><strong>Permissions:</strong> none. Network Quality uses Apple’s internet test and only runs when you confirm.</p>
+      <h3 id="mouse-scrolling">Mouse Scrolling</h3>
+      <p>Scroll a mouse one way and your trackpad the other. macOS has one setting for both.</p>
+      <ul>
+        <li>Turn on the switch to reverse an ordinary mouse. Magic Mouse scrolls like a trackpad, so it keeps the direction set in System Settings.</li>
+      </ul>
+      <p><strong>Permissions:</strong> Accessibility when you turn on the switch. Floe sees no keys or clicks. Direct download only.</p>
       <h3 id="maintenance">Maintenance</h3>
-      <p>Review system preferences, login items, app leftovers, and local logs.</p>
+      <p>Review system preferences, login items, app leftovers, caches, and local logs.</p>
       <ul>
         <li>Nothing changes until you confirm. Removed items go to the Trash, and reversible changes can be restored from <strong>History</strong>.</li>
+        <li><strong>Cleanup</strong> lists developer caches and old installers in Downloads. Nothing is selected for you.</li>
+        <li><strong>Check App…</strong> looks at an app macOS calls damaged. If its signature is intact and not revoked, Floe can remove the download flag. That can’t be undone and doesn’t prove an app is safe, so use it only for apps from a source you trust.</li>
         <li>Make a support ZIP from the logs you see; it redacts your home folder and account name, and Floe never uploads it.</li>
       </ul>
       <p><strong>Permissions:</strong> none beyond the macOS folder prompts for the items you choose.</p>
     </section>
     <section id="developers">
       <h2>For developers</h2>
+      <h3 id="workbench">Developer Workbench</h3>
+      <p>Everyday developer tools that work offline.</p>
+      <ul>
+        <li>Format and query JSON, convert data, test regular expressions, compare text, and inspect JWTs.</li>
+        <li>Encode and decode, make IDs and hashes, and generate passwords, including ones that are easy to say.</li>
+        <li><strong>Clean Links</strong> removes tracking from links. <strong>Unicode Inspector</strong> points out invisible characters.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none. Direct download only.</p>
+      <h3 id="integrations">Integrations</h3>
+      <p>Use Floe from Shortcuts, links, the command line, or the Finder Services menu.</p>
+      <ul>
+        <li><strong>Integration Actions…</strong> in the Floe menu lists what your enabled modules offer. Links ask before they run anything.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none to turn on. Direct download only.</p>
       <h3 id="mcp">MCP Server</h3>
       <p>Let a trusted local MCP client list, preview, and run Floe actions and saved workflows.</p>
       <ul>

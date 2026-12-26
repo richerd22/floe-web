@@ -81,7 +81,9 @@ test("the modules guide covers every shipped module", () => {
   const modules = read("guide/modules.html");
   for (const id of ["drift", "jobs", "workflows", "archives", "formats", "external-tools", "shelf", "snap", "pick",
     "mirror", "capture-core", "tiles", "spaces", "tuck", "clock", "glance", "command-palette", "clipboard-history",
-    "jot", "switchboard", "system-info", "maintenance", "mcp"]) {
+    "jot", "switchboard", "system-info", "maintenance", "mcp", "pdf-studio", "sound", "image-tools", "media-studio", "file-workshop",
+    "screen-recorder", "voice-notes", "call-recorder", "qr-studio", "text-desk", "creative-desk", "calculators",
+    "mouse-scrolling", "workbench", "integrations"]) {
     assert.ok(modules.includes(`<h3 id="${id}">`), id);
   }
 });

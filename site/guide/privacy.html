@@ -49,6 +49,9 @@
       <ul>
         <li><strong>Updates:</strong> the direct download checks Floe’s update feed for new signed releases. The request includes Floe’s version, as standard update checks do, and no information about you or your files. A Mac App Store copy updates through the App Store instead.</li>
         <li><strong>Network Quality</strong> in System Info runs Apple’s internet speed test, only when you confirm.</li>
+        <li><strong>Video downloads</strong> in External Tools run your own copy of yt-dlp for a link you paste. It contacts that site.</li>
+        <li><strong>Web to PDF</strong> in Document &amp; PDF Studio (direct download) loads the web address you enter.</li>
+        <li><strong>Language downloads:</strong> if you ask Text Desk to translate a language your Mac doesn’t have, macOS downloads it from Apple. Your text isn’t uploaded.</li>
         <li><strong>Links you open:</strong> buttons such as Get ffmpeg open a web page in your browser.</li>
         <li>Nothing else. File conversions, transcription, text recognition, and face detection run on device.</li>
       </ul>
@@ -57,10 +60,11 @@
       <h2>macOS permissions</h2>
       <p>Floe asks for a permission only when you use a feature that needs it, and you can turn it off at any time in <strong>System Settings → Privacy &amp; Security</strong>.</p>
       <dl class="format-list guide-actions">
-        <div><dt>Screen Recording</dt><dd>Snap captures and Pick’s ruler. Captures stay on your Mac; the ruler’s snapshot is kept in memory and never saved.</dd></div>
-        <div><dt>Camera and Microphone</dt><dd>Mirror’s preview and level meter, and Capture Core recordings. Mirror saves nothing unless you save a still.</dd></div>
-        <div><dt>System Audio and Speech Recognition</dt><dd>Capture Core only. Transcription runs on device.</dd></div>
-        <div><dt>Accessibility</dt><dd>Tiles, Spaces direct switching, Clipboard History auto-paste, and some Switchboard controls. Floe doesn’t record keystrokes.</dd></div>
+        <div><dt>Screen Recording</dt><dd>Snap captures, Pick’s ruler, scanning part of the screen in QR Studio, and app audio on macOS 14.0–14.3. Screen Recorder uses the macOS picker, so it records only what you choose there. Captures stay on your Mac; the ruler’s snapshot is kept in memory and never saved.</dd></div>
+        <div><dt>Camera and Microphone</dt><dd>Mirror’s preview and level meter, and the microphone in Voice Notes, Call Recorder, Screen Recorder, and Capture Core. Mirror saves nothing unless you save a still.</dd></div>
+        <div><dt>Speech Recognition</dt><dd>Captions and transcripts in Captions &amp; Sound, Voice Notes, Call Recorder, and Capture Core. Recognition runs on your Mac and audio is never uploaded.</dd></div>
+        <div><dt>System Audio Recording</dt><dd>Call Recorder and Capture Core, only when you record app audio.</dd></div>
+        <div><dt>Accessibility</dt><dd>Tiles, Spaces direct switching, Clipboard History auto-paste, Mouse Scrolling, and some Switchboard controls. Floe doesn’t record keystrokes.</dd></div>
         <div><dt>Automation</dt><dd>Command Palette’s Finder selection and some Switchboard controls.</dd></div>
         <div><dt>Calendars</dt><dd>Clock’s optional event list. Events are read for display only.</dd></div>
         <div><dt>Notifications</dt><dd>Optional alerts from Job Workspace and Glance.</dd></div>
@@ -68,7 +72,7 @@
     </section>
     <section id="storage">
       <h2>What stays on your Mac</h2>
-      <p>Settings are stored in Floe’s preferences. Notes, clipboard history, palettes, shelf items, job history, and recordings are stored under <code>~/Library/Application Support/Floe</code> in the direct download, or in the sandbox container <code>~/Library/Containers/fyi.cold.floe/Data/Library/Application Support/Floe</code> in the Mac App Store edition, and never leave your Mac unless you export them. Clipboard History skips items marked as concealed. Settings backups, reports, support ZIPs, and exports are files you create and share yourself; Floe never sends them anywhere.</p>
+      <p>Settings are stored in Floe’s preferences. Notes, clipboard history, palettes, shelf items, job history, and recordings are stored under <code>~/Library/Application Support/Floe</code> in the direct download, or in the sandbox container <code>~/Library/Containers/fyi.cold.floe/Data/Library/Application Support/Floe</code> in the Mac App Store edition, and never leave your Mac unless you export them. Screen recordings are saved in <strong>Movies → Floe</strong>. Clipboard History skips items marked as concealed. Settings backups, reports, support ZIPs, and exports are files you create and share yourself; Floe never sends them anywhere.</p>
     </section>
     <section id="updates">
       <h2>Release update emails</h2>
