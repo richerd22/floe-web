@@ -35,10 +35,10 @@
     <p class="eyebrow"><span class="signal"></span> Field guide</p>
     <h1>Modules</h1>
     <p class="lede">Turn on only what you need. Everything here starts off.</p>
-    <p id="version"><strong>This guide covers Floe 0.3.0, which is on its way.</strong> The current download is 0.2.1. Until you have 0.3.0, you won’t see Document &amp; PDF Studio, Captions &amp; Sound, Scan &amp; Image Tools, Media Studio, File Workshop, Screen Recorder, Voice Notes, Call Recorder, QR Studio, Text Desk, Creative Desk, the calculators, Mouse Scrolling, Developer Workbench, or Integrations. Some options in other modules are new too.</p>
+    <p id="version"><strong>This guide covers Floe 0.4.0, which is on its way.</strong> The current download is 0.2.1. Until you have 0.4.0, you won’t see themes beyond the original look, starter kits, Clean Up, the sliding row in Tiles, Prompter, Breather, Dim, Presenter, or Chatter. Document &amp; PDF Studio, Captions &amp; Sound, Scan &amp; Image Tools, Media Studio, File Workshop, Screen Recorder, Voice Notes, Call Recorder, QR Studio, Text Desk, Creative Desk, the calculators, Mouse Scrolling, Developer Workbench, and Integrations are also newer than 0.2.1.</p>
     <section id="basics">
       <h2>How modules work</h2>
-      <p>Open <strong>Settings → Modules</strong> to see every module with a short summary. <strong>File Actions · Drift Bar</strong> and <strong>Job Workspace</strong> are core and always available. Every other module starts off. Turning one on never shows a permission prompt; a module asks macOS only when you first use a feature that needs it, and the rest of Floe keeps working if you decline.</p>
+      <p>Open <strong>Settings → Modules</strong> to see every module with a short summary. New here? Click a <strong>starter kit</strong>, such as <em>Tidy my Mac</em>, to turn on a few that go together, and click it again to turn them off. <strong>File Actions · Drift Bar</strong> and <strong>Job Workspace</strong> are core and always available. Every other module starts off. Turning one on never shows a permission prompt; a module asks macOS only when you first use a feature that needs it, and the rest of Floe keeps working if you decline.</p>
       <p>Each module opens from the snowflake menu. Many can also have their own menu bar item, a floating panel or window, a Dock entry, and a global shortcut; see <a href="./customize.html#placement">placement and shortcuts</a>. <strong>Pause all modules</strong> in the snowflake menu stops optional modules without forgetting which ones you turned on.</p>
     </section>
     <section id="files">
@@ -170,6 +170,21 @@
         <li><strong>Check before calls</strong> offers a peek when a supported call app starts using the microphone. Close Mirror before sharing your screen in another app.</li>
       </ul>
       <p><strong>Permissions:</strong> Camera when you first open Mirror, Microphone only for the level meter. No audio or video is saved unless you save a still.</p>
+      <h3 id="prompter">Prompter</h3>
+      <p>Read your script right under the camera and look like you know it by heart.</p>
+      <ul>
+        <li>Paste your script, set the speed and text size, and press Space to start.</li>
+        <li>It pauses while your pointer is over it.</li>
+        <li>It asks recorders to leave it out, but newer apps may capture it anyway. Test first, or share one window.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none. Direct download only.</p>
+      <h3 id="presenter">Presenter</h3>
+      <p>Make your pointer easy to follow and draw on the screen.</p>
+      <ul>
+        <li>Turn on a glow around the pointer, with rings when you click.</li>
+        <li><strong>Draw on Screen</strong>: drag to draw, 1 to 5 for colors, Z to undo, C to clear, Escape when done. Drawings are never saved.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none. Direct download only.</p>
       <h3 id="screen-recorder">Screen Recorder</h3>
       <p>Record a window, an app, or a whole display.</p>
       <ul>
@@ -218,8 +233,9 @@
         <li>Choose <strong>Arrange Window…</strong> from the menu, or drag a window to a screen edge or corner.</li>
         <li>No shortcut is set until you record one or choose <strong>Use Suggested</strong> (Control-Option with arrows and letters). Pressing a half shortcut again cycles through ½, ⅔, and ⅓.</li>
         <li>Draw your own layouts on a grid, set gaps, and list apps Tiles should leave alone.</li>
+        <li><strong>Sliding row</strong> lines windows up side by side, even past the edge of the screen, and slides to the one you want. Opening a window never squeezes the others. Click an icon in the panel, use shortcuts, or hold Control-Option and scroll. Turning it off puts every window back.</li>
       </ul>
-      <p><strong>Permissions:</strong> Accessibility the first time you use it. Tiles reads window positions only, never their contents or your keystrokes.</p>
+      <p><strong>Permissions:</strong> Accessibility the first time you use it. Tiles never reads what’s in your windows or your keystrokes. Direct download only.</p>
       <h3 id="spaces">Spaces</h3>
       <p>See your current desktop or full-screen Space in the menu bar and give desktops names.</p>
       <ul>
@@ -245,12 +261,34 @@
       </ul>
       <p><strong>Permissions:</strong> Calendars only if you choose Show Calendar Events. Floe reads events for display and never changes them.</p>
       <h3 id="glance">Glance</h3>
-      <p>See CPU, memory, storage, network, or battery in the menu bar.</p>
+      <p>See CPU, graphics, memory, storage, network, or battery in the menu bar. Show one or several.</p>
       <ul>
-        <li>Click it for all readings and the top processes by CPU or memory.</li>
+        <li>Click it for live charts, a bar for each core, how warm your Mac is running, and the top processes by CPU or memory.</li>
         <li>Choose the update interval and optional threshold alerts.</li>
       </ul>
       <p><strong>Permissions:</strong> notifications only if you want alerts outside Glance.</p>
+      <h3 id="dim">Dim</h3>
+      <p>Fade everything behind the window you’re using.</p>
+      <ul>
+        <li>Choose the strength, and whether the shade uses your theme’s color.</li>
+        <li>Give it a shortcut to switch it from anywhere. It never blocks clicks.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none. Direct download only.</p>
+      <h3 id="breather">Breather</h3>
+      <p>A calm nudge to look away: every 20 minutes for 20 seconds, or times you choose.</p>
+      <ul>
+        <li>It waits for calls and videos, and stepping away counts as a break.</li>
+        <li><strong>Skip</strong> and <strong>Five More Minutes</strong> are always there.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none. Direct download only.</p>
+      <h3 id="chatter">Chatter</h3>
+      <p>Your Mac has opinions about being unplugged. Now you can hear them.</p>
+      <ul>
+        <li>Pick a mood: Kind, Dramatic, or Grumpy.</li>
+        <li>It can speak when you plug in, unplug, fill up, run low, or wake your Mac. Turn off any you’d rather not hear.</li>
+        <li><strong>When I slap it</strong> is off until you turn it on. It needs a laptop with a motion sensor. Go easy.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none. Direct download only.</p>
     </section>
     <section id="productivity">
       <h2>Productivity</h2>
@@ -259,6 +297,7 @@
       <ul>
         <li>Open it from the menu or a shortcut (<kbd>⌥⌘K</kbd> is suggested). Type, use the arrow keys, and press Return.</li>
         <li><strong>Clipboard</strong> (<kbd>⌘1</kbd>) converts copied files, images, or text. <strong>Finder selection</strong> (<kbd>⌘2</kbd>) acts on selected files.</li>
+        <li>Search also finds tools you haven’t turned on, listed last as <strong>Set Up</strong>.</li>
         <li>Optional marketing tools build UTM links, meta tags, and slugs.</li>
       </ul>
       <p><strong>Permissions:</strong> Finder Automation the first time you use Finder selection.</p>
@@ -326,11 +365,22 @@
         <li>Turn on the switch to reverse an ordinary mouse. Magic Mouse scrolls like a trackpad, so it keeps the direction set in System Settings.</li>
       </ul>
       <p><strong>Permissions:</strong> Accessibility when you turn on the switch. Floe sees no keys or clicks. Direct download only.</p>
-      <h3 id="maintenance">Maintenance</h3>
-      <p>Review system preferences, login items, app leftovers, caches, and local logs.</p>
+      <h3 id="clean-up">Clean Up</h3>
+      <p>Free up space, remove apps completely, and see what fills your disk.</p>
       <ul>
-        <li>Nothing changes until you confirm. Removed items go to the Trash, and reversible changes can be restored from <strong>History</strong>.</li>
-        <li><strong>Cleanup</strong> lists developer caches and old installers in Downloads. Nothing is selected for you.</li>
+        <li><strong>Clean</strong> finds app caches, developer files, old logs, old installers, and data from apps you removed. It ticks only what rebuilds itself and isn’t in use.</li>
+        <li><strong>Big Files</strong> and <strong>Space Map</strong> show where your space went. Click a block to look inside.</li>
+        <li><strong>Remove Apps</strong> finds an app’s settings and data along with the app.</li>
+        <li><strong>Similar Photos</strong> groups bursts and near-copies in a folder you choose, comparing them on your Mac.</li>
+        <li><strong>App Updates</strong> asks each app’s own update address, or Apple, which version is newest. It runs only when you click it, and Floe installs nothing.</li>
+        <li>Everything goes to the Trash, and <strong>Put Back</strong> returns it until you empty it. Emptying the Trash is what frees the space.</li>
+        <li>It isn’t an antivirus, and it doesn’t “free up memory”, because macOS already does that well.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none beyond the macOS prompts for folders such as Downloads. Direct download only.</p>
+      <h3 id="maintenance">Maintenance</h3>
+      <p>Change hidden macOS settings, manage login items, unblock an app, and read local logs.</p>
+      <ul>
+        <li>Nothing changes until you confirm. Reversible changes, including what Clean Up moved, can be restored from <strong>History</strong>.</li>
         <li><strong>Check App…</strong> looks at an app macOS calls damaged. If its signature is intact and not revoked, Floe can remove the download flag. That can’t be undone and doesn’t prove an app is safe, so use it only for apps from a source you trust.</li>
         <li>Make a support ZIP from the logs you see; it redacts your home folder and account name, and Floe never uploads it.</li>
       </ul>
