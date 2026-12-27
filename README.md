@@ -1,6 +1,6 @@
 # Floe website
 
-The public website for Floe, a macOS file conversion utility from Third Polar Arch. The site is static and has no build dependencies.
+The public website for Floe, a free drawer of small Mac tools from Third Polar Arch. The site is static and has no build dependencies.
 
 Read the [Floe guide](https://floe.cold.fyi/guide/) or edit the pages in [`site/guide/`](site/guide/).
 
@@ -14,7 +14,13 @@ Read the [Floe guide](https://floe.cold.fyi/guide/) or edit the pages in [`site/
 | `privacy.html` | The app's privacy policy |
 | `roadmap.html` | Available today, in progress, later |
 
-Third Polar Arch’s [Terms](https://thirdpolararch.com/terms) and [Privacy Policy](https://thirdpolararch.com/privacy) apply to Floe, the app, this site and release-update signups; Floe pages only add specifics and must not contradict them. The site stays waitlist-first: it links no download (a test enforces this). For the Mac App Store listing, use `https://floe.cold.fyi/guide/privacy.html` as the privacy policy URL and `https://floe.cold.fyi/guide/help.html#contact` as the support URL. Keep module pages in step with the app's handbook when a module ships or changes, and describe only shipped features outside the roadmap.
+Third Polar Arch’s [Terms](https://thirdpolararch.com/terms) and [Privacy Policy](https://thirdpolararch.com/privacy) apply to Floe, the app, this site and release-update signups; Floe pages only add specifics and must not contradict them. For the Mac App Store listing, use `https://floe.cold.fyi/guide/privacy.html` as the privacy policy URL and `https://floe.cold.fyi/guide/help.html#contact` as the support URL. Keep module pages in step with the app's handbook when a module ships or changes.
+
+## The landing page
+
+`site/index.html` uses `home.css` and `home.js` on top of the shared `styles.css`. The 14 themes and four key sounds in `home.js` mirror `FloeLook.all` and `KeySound` in the app. Pictures in `site/shots/` are drawn by the app itself and hold no personal data.
+
+Anything not in the current public download carries a **Soon** tag. When a new version is live, update the `#instead` note, the "What’s in the download today?" answer, the tags, and `#version` in `modules.html` together.
 
 ## Preview
 

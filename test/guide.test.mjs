@@ -83,7 +83,8 @@ test("the modules guide covers every shipped module", () => {
     "mirror", "capture-core", "tiles", "spaces", "tuck", "clock", "glance", "command-palette", "clipboard-history",
     "jot", "switchboard", "system-info", "maintenance", "mcp", "pdf-studio", "sound", "image-tools", "media-studio", "file-workshop",
     "screen-recorder", "voice-notes", "call-recorder", "qr-studio", "text-desk", "creative-desk", "calculators",
-    "mouse-scrolling", "workbench", "integrations"]) {
+    "mouse-scrolling", "workbench", "integrations", "clean-up", "prompter", "presenter", "breather", "dim", "chatter",
+    "heads-up", "heads-down", "quick-type", "hop", "perch", "ambience", "thock"]) {
     assert.ok(modules.includes(`<h3 id="${id}">`), id);
   }
 });
@@ -96,5 +97,16 @@ test("Help separates the App Store edition from the direct download", () => {
     for (const m of read(file).matchAll(/[^.]*~\/Library\/Application Support\/Floe[^.]*/g)) {
       assert.match(m[0], /direct download/, `${file}: ${m[0]}`);
     }
+  }
+});
+
+test("the landing page marks tools that are not in the current download", () => {
+  const page = read("index.html"), version = read("guide/modules.html").match(/<p id="version">.*<\/p>/)[0];
+  const swaps = [...page.matchAll(/<li><a href="\.\/guide\/modules\.html#[\w-]+"><span>[^<]*<\/span><strong>([^<]+)(<span class="soon">)?/g)];
+  assert.ok(swaps.length > 12);
+  for (const [, label, soon] of swaps) {
+    const name = label.trim();
+    if (name === "Drift Bar" || name === "Tiles") continue;
+    assert.equal(Boolean(soon), version.includes(name), `${name}: Soon tag and version note disagree`);
   }
 });

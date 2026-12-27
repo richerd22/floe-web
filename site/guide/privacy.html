@@ -48,6 +48,7 @@
       <h2>When Floe uses the network</h2>
       <ul>
         <li><strong>Updates:</strong> the direct download checks Floe’s update feed for new signed releases. The request includes Floe’s version, as standard update checks do, and no information about you or your files. A Mac App Store copy updates through the App Store instead.</li>
+        <li><strong>App Updates</strong> in Clean Up asks each app’s own update address, or Apple for App Store apps, which version is newest. Those services see a request from your Mac, only when you use App Updates.</li>
         <li><strong>Network Quality</strong> in System Info runs Apple’s internet speed test, only when you confirm.</li>
         <li><strong>Video downloads</strong> in External Tools run your own copy of yt-dlp for a link you paste. It contacts that site.</li>
         <li><strong>Web to PDF</strong> in Document &amp; PDF Studio (direct download) loads the web address you enter.</li>
@@ -64,15 +65,15 @@
         <div><dt>Camera and Microphone</dt><dd>Mirror’s preview and level meter, and the microphone in Voice Notes, Call Recorder, Screen Recorder, and Capture Core. Mirror saves nothing unless you save a still.</dd></div>
         <div><dt>Speech Recognition</dt><dd>Captions and transcripts in Captions &amp; Sound, Voice Notes, Call Recorder, and Capture Core. Recognition runs on your Mac and audio is never uploaded.</dd></div>
         <div><dt>System Audio Recording</dt><dd>Call Recorder and Capture Core, only when you record app audio.</dd></div>
-        <div><dt>Accessibility</dt><dd>Tiles, Spaces direct switching, Clipboard History auto-paste, Mouse Scrolling, and some Switchboard controls. Floe doesn’t record keystrokes.</dd></div>
+        <div><dt>Accessibility</dt><dd>Tiles, Spaces direct switching, Clipboard History auto-paste, Mouse Scrolling, Hop, Quick Type, Thock, and some Switchboard controls. Quick Type and Thock notice key presses so they can work. Quick Type keeps only your last 32 characters, in memory, and Thock keeps nothing. Neither can see password fields, and Floe never saves or sends what you type.</dd></div>
         <div><dt>Automation</dt><dd>Command Palette’s Finder selection and some Switchboard controls.</dd></div>
-        <div><dt>Calendars</dt><dd>Clock’s optional event list. Events are read for display only.</dd></div>
+        <div><dt>Calendars</dt><dd>Clock’s optional event list and Heads Up’s meeting alerts. Events are read, never changed or uploaded.</dd></div>
         <div><dt>Notifications</dt><dd>Optional alerts from Job Workspace and Glance.</dd></div>
       </dl>
     </section>
     <section id="storage">
       <h2>What stays on your Mac</h2>
-      <p>Settings are stored in Floe’s preferences. Notes, clipboard history, palettes, shelf items, job history, and recordings are stored under <code>~/Library/Application Support/Floe</code> in the direct download, or in the sandbox container <code>~/Library/Containers/fyi.cold.floe/Data/Library/Application Support/Floe</code> in the Mac App Store edition, and never leave your Mac unless you export them. Screen recordings are saved in <strong>Movies → Floe</strong>. Clipboard History skips items marked as concealed. Settings backups, reports, support ZIPs, and exports are files you create and share yourself; Floe never sends them anywhere.</p>
+      <p>Settings are stored in Floe’s preferences. Notes, clipboard history, Quick Type codes, palettes, shelf items, job history, and recordings are stored under <code>~/Library/Application Support/Floe</code> in the direct download, or in the sandbox container <code>~/Library/Containers/fyi.cold.floe/Data/Library/Application Support/Floe</code> in the Mac App Store edition, and never leave your Mac unless you export them. Screen recordings are saved in <strong>Movies → Floe</strong>. Clipboard History skips items marked as concealed. Settings backups, reports, support ZIPs, and exports are files you create and share yourself; Floe never sends them anywhere.</p>
     </section>
     <section id="updates">
       <h2>Release update emails</h2>

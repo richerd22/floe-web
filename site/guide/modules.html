@@ -35,7 +35,7 @@
     <p class="eyebrow"><span class="signal"></span> Field guide</p>
     <h1>Modules</h1>
     <p class="lede">Turn on only what you need. Everything here starts off.</p>
-    <p id="version"><strong>This guide covers Floe 0.4.0, which is on its way.</strong> The current download is 0.2.1. Until you have 0.4.0, you won’t see themes beyond the original look, starter kits, Clean Up, the sliding row in Tiles, Prompter, Breather, Dim, Presenter, or Chatter. Document &amp; PDF Studio, Captions &amp; Sound, Scan &amp; Image Tools, Media Studio, File Workshop, Screen Recorder, Voice Notes, Call Recorder, QR Studio, Text Desk, Creative Desk, the calculators, Mouse Scrolling, Developer Workbench, and Integrations are also newer than 0.2.1.</p>
+    <p id="version"><strong>This guide covers Floe 0.5.0, which is on its way.</strong> The current download is 0.2.1. Until you have 0.5.0, you won’t see themes beyond the original look, starter kits, Clean Up, the sliding row in Tiles, Prompter, Breather, Dim, Presenter, Chatter, Heads Up, Heads Down, Quick Type, Hop, Perch, Ambience, or Thock. Document &amp; PDF Studio, Captions &amp; Sound, Scan &amp; Image Tools, Media Studio, File Workshop, Screen Recorder, Voice Notes, Call Recorder, QR Studio, Text Desk, Creative Desk, the calculators, Mouse Scrolling, Developer Workbench, and Integrations are also newer than 0.2.1.</p>
     <section id="basics">
       <h2>How modules work</h2>
       <p>Open <strong>Settings → Modules</strong> to see every module with a short summary. New here? Click a <strong>starter kit</strong>, such as <em>Tidy my Mac</em>, to turn on a few that go together, and click it again to turn them off. Or type what you want to do, such as <em>uninstall</em> or <em>webcam</em>, in <strong>What do you need?</strong> <strong>File Actions · Drift Bar</strong> and <strong>Job Workspace</strong> are core and always available. Every other module starts off. Turning one on never shows a permission prompt; a module asks macOS only when you first use a feature that needs it, and the rest of Floe keeps working if you decline.</p>
@@ -244,6 +244,23 @@
         <li>Optional direct switching and automation links are off until you turn them on.</li>
       </ul>
       <p><strong>Permissions:</strong> none to show or name Spaces. Direct switching asks for Accessibility.</p>
+      <h3 id="hop">Hop</h3>
+      <p>Jump to any open window by typing part of its name.</p>
+      <ul>
+        <li>Set a shortcut in Hop’s settings, type a few letters, and press <kbd>Return</kbd>.</li>
+        <li>Press <kbd>Return</kbd> right away to flip back to the last window you used.</li>
+        <li>Minimized windows are included. Windows on other Spaces may not appear.</li>
+      </ul>
+      <p><strong>Permissions:</strong> Accessibility, the first time you open it. Hop reads window titles, never what’s inside. Direct download only.</p>
+      <h3 id="perch">Perch</h3>
+      <p>Your tools, one nudge from the notch.</p>
+      <ul>
+        <li>Point at the notch and Perch drops down with your tools, the date, your battery, and what’s next.</li>
+        <li>No notch? Touch the middle of the top edge.</li>
+        <li>Drag files to the notch to park them in <a href="#shelf">Shelf</a>, if Shelf is on.</li>
+        <li>Choose up to eight tools in its settings. If you also use Mirror’s notch option, turn that off and open Mirror from Perch.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none. Direct download only.</p>
       <h3 id="tuck">Tuck</h3>
       <p>Hide menu bar items you rarely use without quitting their apps.</p>
       <ul>
@@ -289,9 +306,50 @@
         <li><strong>When I slap it</strong> is off until you turn it on. It needs a laptop with a motion sensor. Go easy.</li>
       </ul>
       <p><strong>Permissions:</strong> none. Direct download only.</p>
+      <h3 id="ambience">Ambience</h3>
+      <p>Rain, waves, wind, a fireplace, an airplane cabin, and brown, pink and white noise.</p>
+      <ul>
+        <li>Mix as many as you like, each with its own volume.</li>
+        <li><strong>Fade out in…</strong> stops it gently after 15 to 90 minutes.</li>
+        <li>The sounds are made on your Mac, so it works offline. It never starts by itself.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none. Direct download only.</p>
+      <h3 id="thock">Thock</h3>
+      <p>Makes any keyboard sound like a really nice one.</p>
+      <ul>
+        <li>Choose Thock, Clicky, Typewriter, or Bubbles.</li>
+        <li>It goes quiet while any app is using your mic. You can turn that off.</li>
+      </ul>
+      <p><strong>Permissions:</strong> Accessibility, when you click <strong>Allow in System Settings</strong>. Thock notices only that a key was pressed and never saves which one. Direct download only.</p>
     </section>
     <section id="productivity">
       <h2>Productivity</h2>
+      <h3 id="heads-up">Heads Up</h3>
+      <p>You will not miss this meeting.</p>
+      <ul>
+        <li>When a meeting is about to start, a card fills your screens with its name, a countdown, and <strong>Join Call</strong> if it has a link.</li>
+        <li><strong>One More Minute</strong> brings it back. Escape or <strong>Got It</strong> closes it.</li>
+        <li>Prefer something quieter? Choose a small card, turn off the sound, or show only meetings with a call link.</li>
+        <li>It asks screen recorders to leave the card out, but some newer apps capture it anyway.</li>
+      </ul>
+      <p><strong>Permissions:</strong> Calendars, when you click <strong>Allow Calendar</strong>. Heads Up never changes or uploads your events. Direct download only.</p>
+      <h3 id="heads-down">Heads Down</h3>
+      <p>A focus timer that keeps distractions out of the way.</p>
+      <ul>
+        <li>Pick 15, 25, 50, or 90 minutes and the apps that pull you away.</li>
+        <li>Open one and it steps aside. Really need it? Take two minutes.</li>
+        <li>End early any time. It hides apps, not websites, and never quits anything.</li>
+      </ul>
+      <p><strong>Permissions:</strong> none. Direct download only.</p>
+      <h3 id="quick-type">Quick Type</h3>
+      <p>Type a short code and get the whole thing, in any app.</p>
+      <ul>
+        <li>Try <code>;date</code>, or make your own with <strong>New Code</strong>.</li>
+        <li>Codes can fill in today’s date or whatever you copied last.</li>
+        <li>Starting codes with <code>;</code> keeps them from going off by accident.</li>
+        <li>Don’t save passwords in it.</li>
+      </ul>
+      <p><strong>Permissions:</strong> Accessibility, when you click <strong>Allow in System Settings</strong>. It remembers only your last 32 characters, in memory, never saves what you type, and can’t see password fields. Direct download only.</p>
       <h3 id="command-palette">Command Palette</h3>
       <p>Search every enabled Floe command and run file tools on your clipboard or Finder selection.</p>
       <ul>
